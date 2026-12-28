@@ -1,0 +1,678 @@
+file	parsed_title	release_label	year	crop	status
+Pokemon Art Academy (Europe) (En,Fr,De,Es,It)	Pokemon Art Academy	Released:	2014	SINGLE(400x239)	EXACT
+Pokemon Art Academy (Japan)	Pokemon Art Academy	Released:	2014	SINGLE(400x239)	EXACT
+Pokemon Art Academy (Korea)	Pokemon Art Academy	Released:	2015	SINGLE(400x239)	EXACT
+Pokemon Art Academy (USA) (En,Fr,Es) (Rev 2)	Pokemon Art Academy	Released:	2014	SINGLE(400x239)	EXACT
+Pokemon Chou Fushigi no Dungeon (Japan)	Pokemon Chou Fushigi no Dungeon	Released:	2015	SINGLE(400x240)	EXACT
+Pokemon Fushigi no Dungeon - Magnagate to Mugendai Meikyuu (Japan)	Pokemon Fushigi no Dungeon - Magnagate to Mugendai Meikyuu	Released:	2012	SINGLE(400x221)	EXACT
+Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko)	Pokemon Moon	Released:	2016	SINGLE(400x240)	FUZZY(pok mon moon)
+Pokemon Moon (Taiwan) (En,Ja,Fr,De,Es,It,Zh-Hant,Zh-Hans,Ko)	Pokemon Moon	Released:	2016	SINGLE(400x240)	FUZZY(pok mon moon)
+Pokemon Moon (USA) (En,Ja,Fr,De,Es,It,Zh,Ko)	Pokemon Moon	Released:	2016	TOP_CROP(512x614->512x307)	FUZZY(pok mon moon)
+Pokemon Mystery Dungeon - Gates to Infinity (Europe) (En,Fr,De,Es,It)	Pokemon Mystery Dungeon - Gates to Infinity	Released:	2013	SINGLE(400x221)	FUZZY(pok mon mystery dungeon gates to infinity)
+Pokemon Mystery Dungeon - Gates to Infinity (USA)	Pokemon Mystery Dungeon - Gates to Infinity	Released:	2013	TOP_CROP(512x614->512x307)	FUZZY(pok mon mystery dungeon gates to infinity)
+Pokemon Omega Ruby (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2)	Pokemon Omega Ruby	Released:	2015	SINGLE(399x239)	EXACT
+Pokemon Omega Ruby (Japan) (En,Ja,Fr,De,Es,It,Ko) (Rev 2)	Pokemon Omega Ruby	Released:	2015	SINGLE(400x240)	EXACT
+Pokemon Omega Ruby (Korea) (En,Ja,Fr,De,Es,It,Ko) (Rev 2)	Pokemon Omega Ruby	Released:	2015	SINGLE(400x240)	EXACT
+Pokemon Omega Ruby (Taiwan) (En,Ja,Fr,De,Es,It,Ko) (Rev 2)	Pokemon Omega Ruby	Released:	2015	SINGLE(399x239)	EXACT
+Pokemon Omega Ruby (USA) (En,Ja,Fr,De,Es,It,Ko)	Pokemon Omega Ruby	Released:	2015	TOP_CROP(512x614->512x307)	EXACT
+Pokemon Omega Ruby (USA)	Pokemon Omega Ruby	Released:	2015	TOP_CROP(512x614->512x307)	EXACT
+Pokemon Picross (USA)	Pokemon Picross	Released:	2015	TOP_CROP(400x480->400x240)	FUZZY(pok mon picross)
+Pokemon Rumble Blast (USA) (Rev 1)	Pokemon Rumble Blast	Released:	2012	SINGLE(400x241)	FUZZY(pok mon rumble blast)
+Pokemon Rumble Blast (USA)	Pokemon Rumble Blast	Released:	2012	SINGLE(400x241)	FUZZY(pok mon rumble blast)
+Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko)	Pokemon Sun	Released:	2016	SINGLE(400x240)	FUZZY(pok mon sun)
+Pokemon Sun (Taiwan) (En,Ja,Fr,De,Es,It,Zh-Hant,Zh-Hans,Ko)	Pokemon Sun	Released:	2016	SINGLE(400x240)	FUZZY(pok mon sun)
+Pokemon Sun (USA) (En,Ja,Fr,De,Es,It,Zh,Ko)	Pokemon Sun	Released:	2016	TOP_CROP(512x614->512x307)	FUZZY(pok mon sun)
+Pokemon Sun and Moon Special Demo Version (USA)	Pokemon Sun and Moon Special Demo Version	Released:		TOP_CROP(400x480->400x240)	UNMATCHED
+Pokemon Super Mystery Dungeon (Europe) (En,Fr,De,Es,It)	Pokemon Super Mystery Dungeon	Released:	2016	SINGLE(400x240)	FUZZY(pok mon super mystery dungeon)
+Pokemon Super Mystery Dungeon (USA)	Pokemon Super Mystery Dungeon	Released:	2017	TOP_CROP(512x614->512x307)	FUZZY(pok mon super mystery dungeon)
+Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko)	Pokemon Ultra Moon	Released:	2017	SINGLE(400x240)	FUZZY(pok mon ultra moon)
+Pokemon Ultra Moon (Taiwan) (En,Ja,Fr,De,Es,It,Zh-Hant,Zh-Hans,Ko)	Pokemon Ultra Moon	Released:	2017	SINGLE(400x240)	FUZZY(pok mon ultra moon)
+Pokemon Ultra Moon (USA) (En,Ja,Fr,De,Es,It,Zh,Ko)	Pokemon Ultra Moon	Released:	2017	TOP_CROP(512x614->512x307)	FUZZY(pok mon ultra moon)
+Pokemon Ultra Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko)	Pokemon Ultra Sun	Released:	2017	SINGLE(400x240)	FUZZY(pok mon ultra sun)
+Pokemon Ultra Sun (Taiwan) (En,Ja,Fr,De,Es,It,Zh-Hant,Zh-Hans,Ko)	Pokemon Ultra Sun	Released:	2017	SINGLE(400x240)	FUZZY(pok mon ultra sun)
+Pokemon Ultra Sun (USA) (En,Ja,Fr,De,Es,It,Zh,Ko)	Pokemon Ultra Sun	Released:	2017	TOP_CROP(512x614->512x307)	FUZZY(pok mon ultra sun)
+Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko)	Pokemon X	Released:	2013	SINGLE(398x217)	EXACT
+Pokemon X (Japan) (En,Ja,Fr,De,Es,It,Ko) (Rev 1)	Pokemon X	Released:	2013	SINGLE(400x240)	EXACT
+Pokemon X (Korea) (En,Ja,Fr,De,Es,It,Ko)	Pokemon X	Released:	2013	SINGLE(400x240)	EXACT
+Pokemon X (Taiwan) (En,Ja,Fr,De,Es,It,Ko)	Pokemon X	Released:	2013	SINGLE(398x217)	EXACT
+Pokemon X (USA) (En,Ja,Fr,De,Es,It,Ko)	Pokemon X	Released:	2013	TOP_CROP(512x614->512x307)	EXACT
+Pokemon X (USA)	Pokemon X	Released:	2013	TOP_CROP(512x614->512x307)	EXACT
+Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko)	Pokemon Y	Released:	2013	SINGLE(400x239)	EXACT
+Pokemon Y (Japan) (En,Ja,Fr,De,Es,It,Ko) (Rev 1)	Pokemon Y	Released:	2013	SINGLE(400x239)	EXACT
+Pokemon Y (Korea) (En,Ja,Fr,De,Es,It,Ko)	Pokemon Y	Released:	2013	SINGLE(400x239)	EXACT
+Pokemon Y (Taiwan) (En,Ja,Fr,De,Es,It,Ko)	Pokemon Y	Released:	2013	SINGLE(400x239)	EXACT
+Pokemon Y (USA) (En,Ja,Fr,De,Es,It,Ko)	Pokemon Y	Released:	2013	TOP_CROP(512x614->512x307)	EXACT
+Pokemon Y (USA)	Pokemon Y	Released:	2013	TOP_CROP(512x614->512x307)	EXACT
+Pokemon Yellow Version (USA)	Pokemon Yellow Version	Released:	2016	TOP_CROP(400x480->400x240)	FUZZY(pok mon yellow version)
+Poochy _ Yoshi's Woolly World (Europe) (En,Fr,De,Es,It,Nl)	Poochy _ Yoshi's Woolly World	Released:	2017	TOP_CROP(400x480->400x240)	FUZZY(poochy and yoshi s woolly world)
+Poochy _ Yoshi's Woolly World (USA) (En,Fr,Es) (Rev 1)	Poochy _ Yoshi's Woolly World	Released:	2017	TOP_CROP(400x480->400x240)	FUZZY(poochy and yoshi s woolly world)
+Poochy _ Yoshi's Woolly World (USA)	Poochy _ Yoshi's Woolly World	Released:	2017	TOP_CROP(512x614->512x307)	FUZZY(poochy and yoshi s woolly world)
+Poochy to! Yoshi Wool World (Japan) (Rev 1)	Poochy to! Yoshi Wool World	Released:	2017	TOP_CROP(400x480->400x240)	EXACT
+Popolocrois - Bokujou Monogatari (Japan)	Popolocrois - Bokujou Monogatari	Released:	2015	SINGLE(400x215)	EXACT
+Poptropica - Forgotten Islands (USA)	Poptropica - Forgotten Islands	Released:		SINGLE(400x240)	EXACT_NO_YEAR
+Power Rangers - Megaforce (Europe) (En,Fr,De,Es,It)	Power Rangers - Megaforce	Released:	2013	SINGLE(400x215)	EXACT
+Power Rangers - Megaforce (USA) (En,Fr,Es)	Power Rangers - Megaforce	Released:	2013	SINGLE(400x215)	EXACT
+Power Rangers - Super Megaforce (Europe) (En,Fr,De,Es,It)	Power Rangers - Super Megaforce	Released:	2014	SINGLE(399x220)	EXACT
+Power Rangers - Super Megaforce (USA)	Power Rangers - Super Megaforce	Released:	2014	SINGLE(399x220)	EXACT
+Poyo Poyo Kansatsu Nikki (Japan)	Poyo Poyo Kansatsu Nikki	Released:	2012	SINGLE(400x239)	EXACT
+Pretty Rhythm - My Deco Rainbow Wedding (Japan)	Pretty Rhythm - My Deco Rainbow Wedding	Released:	2013	SINGLE(400x240)	EXACT
+Pretty Rhythm - Rainbow Live Kirakira My Design (Japan)	Pretty Rhythm - Rainbow Live Kirakira My Design	Released:	2013	SINGLE(400x240)	EXACT
+PriPara - Mezase! Idol Grand Prix No.1! (Japan)	PriPara - Mezase! Idol Grand Prix No.1!	Released:	2015	SINGLE(362x241)	EXACT
+PriPara Mezameyo! Megami no Dress Design (Japan)	PriPara Mezameyo! Megami no Dress Design	Released:	2016	SINGLE(400x240)	EXACT
+PriPara _ Pretty Rhythm - PriPara de Tsukaeru Oshare Item 1450! (Japan)	PriPara _ Pretty Rhythm - PriPara de Tsukaeru Oshare Item 1450!	Released:	2015	SINGLE(335x241)	FUZZY(pripara and pretty rhythm pripara de tsukaeru oshare item 1450)
+Pro Evolution Soccer 2011 3D (Europe) (En,Fr,De)	Pro Evolution Soccer 2011 3D	Released:	2011	SINGLE(400x241)	EXACT
+Pro Evolution Soccer 2011 3D (Europe) (Es,It)	Pro Evolution Soccer 2011 3D	Released:	2011	SINGLE(400x241)	EXACT
+Pro Evolution Soccer 2011 3D (USA) (En,Fr,Es)	Pro Evolution Soccer 2011 3D	Released:	2011	SINGLE(400x241)	EXACT
+Pro Evolution Soccer 2012 3D (Europe) (En,Nl,Sv,Ru,Tr)	Pro Evolution Soccer 2012 3D	Released:	2011	SINGLE(400x218)	EXACT
+Pro Evolution Soccer 2012 3D (Europe) (Es,It,Pt,El)	Pro Evolution Soccer 2012 3D	Released:	2011	SINGLE(400x218)	EXACT
+Pro Evolution Soccer 2012 3D (Europe) (Fr,De)	Pro Evolution Soccer 2012 3D	Released:	2011	SINGLE(400x218)	EXACT
+Pro Evolution Soccer 2012 3D (USA) (En,Fr,Es,Pt)	Pro Evolution Soccer 2012 3D	Released:	2011	SINGLE(400x218)	EXACT
+Pro Evolution Soccer 2013 3D (Europe) (En,Sv,No,Ru,Tr)	Pro Evolution Soccer 2013 3D	Released:	2012	SINGLE(398x220)	EXACT
+Pro Evolution Soccer 2013 3D (Europe) (Es,It,Pt,El)	Pro Evolution Soccer 2013 3D	Released:	2012	SINGLE(398x220)	EXACT
+Pro Evolution Soccer 2013 3D (Europe) (Fr,De)	Pro Evolution Soccer 2013 3D	Released:	2012	SINGLE(398x220)	EXACT
+Pro Evolution Soccer 2013 3D (USA) (En,Fr,Es,Pt)	Pro Evolution Soccer 2013 3D	Released:	2012	SINGLE(398x220)	EXACT
+Pro Yakyuu Famista 2011 (Japan)	Pro Yakyuu Famista 2011	Released:	2011	SINGLE(378x225)	EXACT
+Pro Yakyuu Famista Returns (Japan)	Pro Yakyuu Famista Returns	Released:	2015	SINGLE(400x240)	EXACT
+Pro Yakyuu Spirits 2011 (Japan)	Pro Yakyuu Spirits 2011	Released:	2011	SINGLE(400x238)	EXACT
+Profesor Layton y el Legado de los Ashalanti, El (Spain)	Profesor Layton y el Legado de los Ashalanti, El	Released:	2013	SINGLE(399x238)	FUZZY(el profesor layton y el legado de los ashalanti)
+Profesor Layton y la Mascara de los Prodigios, El (Spain) (Rev 1)	Profesor Layton y la Mascara de los Prodigios, El	Released:	2012	SINGLE(399x241)	FUZZY(el profesor layton y la m scara de los prodigios)
+Profesor Layton y la Mascara de los Prodigios, El (Spain)	Profesor Layton y la Mascara de los Prodigios, El	Released:	2012	SINGLE(399x241)	FUZZY(el profesor layton y la m scara de los prodigios)
+Professeur Layton et l'Heritage des Aslantes (France)	Professeur Layton et l'Heritage des Aslantes	Released:	2013	SINGLE(399x238)	FUZZY(professeur layton et l h ritage des aslantes)
+Professeur Layton et le Masque des Miracles (France)	Professeur Layton et le Masque des Miracles	Released:	2012	SINGLE(400x217)	EXACT
+Professor Layton and the Azran Legacy (Europe)	Professor Layton and the Azran Legacy	Released:	2013	SINGLE(399x238)	EXACT
+Professor Layton and the Azran Legacy (USA)	Professor Layton and the Azran Legacy	Released:	2014	TOP_CROP(400x480->400x240)	EXACT
+Professor Layton and the Miracle Mask (Europe)	Professor Layton and the Miracle Mask	Released:	2012	SINGLE(399x241)	EXACT
+Professor Layton and the Miracle Mask (USA) (Rev 1)	Professor Layton and the Miracle Mask	Released:	2012	SINGLE(399x241)	EXACT
+Professor Layton and the Miracle Mask (USA)	Professor Layton and the Miracle Mask	Released:	2012	TOP_CROP(400x480->400x240)	EXACT
+Professor Layton e l'Eredita' degli Aslant, Il (Italy)	Professor Layton e l'Eredita' degli Aslant, Il	Released:	2013	SINGLE(399x238)	FUZZY(il professor layton e l eredita degli aslant)
+Professor Layton e la Maschera dei Miracoli, Il (Italy)	Professor Layton e la Maschera dei Miracoli, Il	Released:	2012	SINGLE(399x241)	FUZZY(il professor layton e la maschera dei miracoli)
+Professor Layton en de Erfenis van de Azran (Netherlands)	Professor Layton en de Erfenis van de Azran	Released:	2013	SINGLE(399x238)	EXACT
+Professor Layton en het Masker der Wonderen (Netherlands)	Professor Layton en het Masker der Wonderen	Released:	2012	SINGLE(399x241)	EXACT
+Professor Layton und das Vermaechtnis von Aslant (Germany)	Professor Layton und das Vermaechtnis von Aslant	Released:	2013	SINGLE(399x238)	FUZZY(professor layton und das verm chtnis von aslant)
+Professor Layton und die Maske der Wunder (Germany)	Professor Layton und die Maske der Wunder	Released:	2012	SINGLE(399x241)	EXACT
+Professor Layton vs Phoenix Wright - Ace Attorney (Europe) (En,Es,It)	Professor Layton vs Phoenix Wright - Ace Attorney	Released:	2014	SINGLE(396x239)	EXACT
+Professor Layton vs Phoenix Wright - Ace Attorney (Europe) (En,Fr,De,Nl)	Professor Layton vs Phoenix Wright - Ace Attorney	Released:	2014	SINGLE(396x239)	EXACT
+Professor Layton vs. Phoenix Wright - Ace Attorney (USA) (En,Fr,Es)	Professor Layton vs. Phoenix Wright - Ace Attorney	Released:	2014	SINGLE(396x239)	EXACT
+Professor Layton vs. Phoenix Wright - Ace Attorney (USA)	Professor Layton vs. Phoenix Wright - Ace Attorney	Released:	2014	TOP_CROP(400x480->400x240)	EXACT
+Project Cross Zone 2 (Korea)	Project Cross Zone 2	Released:	2023	SINGLE(397x216)	EXACT
+Project X Zone (Europe)	Project X Zone	Released:	2013	SINGLE(400x237)	EXACT
+Project X Zone (Japan)	Project X Zone	Released:	2012	SINGLE(400x237)	EXACT
+Project X Zone (USA)	Project X Zone	Released:	2012	TOP_CROP(400x480->400x240)	EXACT
+Project X Zone 2 (Europe) (En,Fr,De,Es,It)	Project X Zone 2	Released:	2016	SINGLE(397x216)	EXACT
+Project X Zone 2 (USA)	Project X Zone 2	Released:	2016	TOP_CROP(400x480->400x240)	EXACT
+Project X Zone 2 - Brave New World (Japan)	Project X Zone 2 - Brave New World	Released:	2015	SINGLE(397x216)	EXACT
+Project X Zone 2 - Brave New World (Original Game Sound Edition) (Japan)	Project X Zone 2 - Brave New World	Released:	2015	SINGLE(397x216)	EXACT
+Puppies 3D (USA) (En,Fr,Es)	Puppies 3D	Released:	2011	SINGLE(400x238)	EXACT
+Puppies World 3D (Europe) (En,Fr,De,Es,It)	Puppies World 3D	Released:	2011	SINGLE(400x238)	EXACT
+Purr Pals - Purrfection (Europe) (En,Fr,De,Es,It)	Purr Pals - Purrfection	Released:	2012	SINGLE(397x217)	EXACT
+Purr Pals - Purrfection (USA) (En,Fr,Es)	Purr Pals - Purrfection	Released:	2011	SINGLE(397x217)	EXACT
+Putty Squad (Europe) (En,Fr,De,Es,It)	Putty Squad	Released:	2014	SINGLE(399x238)	EXACT
+Putty Squad (USA) (En,Fr,Es)	Putty Squad	Released:	2014	SINGLE(399x238)	EXACT
+Puyo Puyo Chronicle (Japan)	Puyo Puyo Chronicle	Released:	2016	SINGLE(400x240)	EXACT
+Puyo Puyo Tetris (Japan)	Puyo Puyo Tetris	Released:	2014	SINGLE(400x214)	EXACT
+Puyo Puyo!! 20th Anniversary (Japan)	Puyo Puyo!! 20th Anniversary	Released:	2011	SINGLE(400x234)	EXACT
+Puzzle Bobble Universe (Europe) (En,Fr,De,Es,It)	Puzzle Bobble Universe	Released:	2011	SINGLE(400x239)	EXACT
+Puzzle _ Dragons - Super Mario Bros. Edition (Japan)	Puzzle _ Dragons - Super Mario Bros. Edition	Released:	2015	SINGLE(400x238)	FUZZY(puzzle and dragons super mario bros edition)
+Puzzle _ Dragons X - Kami no Shou (Japan)	Puzzle _ Dragons X - Kami no Shou	Released:	2016	TOP_CROP(400x480->400x240)	FUZZY(puzzle and dragons x kami no shou)
+Puzzle _ Dragons X - Ryuu no Shou (Japan)	Puzzle _ Dragons X - Ryuu no Shou	Released:	2016	SINGLE(400x240)	FUZZY(puzzle and dragons x ryuu no shou)
+Puzzle _ Dragons Z + Puzzle _ Dragons Super Mario Bros. Edition (Europe)	Puzzle _ Dragons Z + Puzzle _ Dragons Super Mario Bros. Edition	Released:	2015	SINGLE(399x239)	FUZZY(puzzle and dragons z puzzle and dragons super mario bros edition)
+Puzzle _ Dragons Z + Puzzle _ Dragons Super Mario Bros. Edition (USA)	Puzzle _ Dragons Z + Puzzle _ Dragons Super Mario Bros. Edition	Released:	2015	SINGLE(399x239)	FUZZY(puzzle and dragons z puzzle and dragons super mario bros edition)
+Puzzler Brain Games (Europe) (En,Fr,De,Es,It)	Puzzler Brain Games	Released:	2013	SINGLE(400x237)	EXACT
+Puzzler Mind Gym 3D (Europe) (En,Fr,De,Es,It)	Puzzler Mind Gym 3D	Released:		SINGLE(394x237)	EXACT_NO_YEAR
+Puzzler Mind Gym 3D (USA) (En,Fr,Es)	Puzzler Mind Gym 3D	Released:		SINGLE(394x237)	EXACT_NO_YEAR
+Puzzler World 2012 3D (Europe) (En,Fr,De,Es,It)	Puzzler World 2012 3D	Released:	2012	SINGLE(400x238)	EXACT
+Puzzler World 2012 3D (USA) (En,Fr,Es)	Puzzler World 2012 3D	Released:	2012	SINGLE(400x238)	EXACT
+Puzzler World 2013 (Europe) (En,Fr,De,Es,It)	Puzzler World 2013	Released:	2013	SINGLE(400x237)	EXACT
+Puzzler World 2013 (USA)	Puzzler World 2013	Released:	2013	SINGLE(400x237)	EXACT
+RPG Maker Fes (Europe) (En,Fr,De,Es,It)	RPG Maker Fes	Released:	2017	SINGLE(400x240)	EXACT
+RPG Maker Fes (USA) (En,Fr,Es)	RPG Maker Fes	Released:	2018	SINGLE(400x240)	EXACT
+RPG Maker Fes (USA)	RPG Maker Fes	Released:	2018	TOP_CROP(400x480->400x240)	EXACT
+RPG Tsukuru Fes (Japan)	RPG Tsukuru Fes	Released:	2016	SINGLE(400x240)	EXACT
+Rabbids - Travel in Time 3D (USA) (En,Fr,Es)	Rabbids - Travel in Time 3D	Released:	2013	SINGLE(317x241)	EXACT
+Rabbids 3D (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da)	Rabbids 3D	Released:	2011	SINGLE(317x241)	EXACT
+Rabbids Rumble (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)	Rabbids Rumble	Released:		SINGLE(400x241)	EXACT_NO_YEAR
+Rabbids Rumble (USA) (En,Fr,Es,Pt)	Rabbids Rumble	Released:		SINGLE(400x241)	EXACT_NO_YEAR
+Rabbids Time Travel (Japan)	Rabbids Time Travel	Released:	2011	SINGLE(317x241)	EXACT
+Radiant Historia - Perfect Chronology (Europe)	Radiant Historia - Perfect Chronology	Released:	2018	SINGLE(400x240)	EXACT
+Radiant Historia - Perfect Chronology (Japan)	Radiant Historia - Perfect Chronology	Released:	2017	SINGLE(400x240)	EXACT
+Radiant Historia - Perfect Chronology (USA)	Radiant Historia - Perfect Chronology	Released:	2018	TOP_CROP(400x480->400x240)	EXACT
+Raishi (Japan)	Raishi	Released:	2015	SINGLE(399x237)	EXACT
+Rayman 3D (Europe) (En,Fr,De,Es,It) (Rev 1)	Rayman 3D	Released:	2012	SINGLE(322x242)	EXACT
+Rayman 3D (Europe) (En,Fr,De,Es,It)	Rayman 3D	Released:	2012	SINGLE(322x242)	EXACT
+Rayman 3D (USA) (En,Fr,De,Es,It)	Rayman 3D	Released:	2011	SINGLE(322x242)	EXACT
+Rayman Origins (Europe) (En,Fr,De,Es,It,Nl) (Rev 1)	Rayman Origins	Released:	2012	SINGLE(310x237)	EXACT
+Rayman Origins (Europe) (En,Fr,De,Es,It,Nl)	Rayman Origins	Released:	2012	SINGLE(310x237)	EXACT
+Rayman Origins (Japan)	Rayman Origins	Released:	2012	SINGLE(310x237)	EXACT
+Rayman Origins (USA) (En,Fr,Es)	Rayman Origins	Released:	2013	SINGLE(310x237)	EXACT
+Rayman and Rabbids Family Pack (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da) (Rev 1)	Rayman and Rabbids Family Pack	Released:	2014	SINGLE(400x238)	EXACT
+Real 3D Bass Fishing - Fish On (Japan)	Real 3D Bass Fishing - Fish On	Released:	2011	SINGLE(344x204)	EXACT
+Real Heroes - Firefighter 3D (Europe) (En,Fr,De,Es,It)	Real Heroes - Firefighter 3D	Released:	2015	SINGLE(400x241)	EXACT
+Real Heroes - Firefighter 3D (Germany) (En,Fr,De,Es,It)	Real Heroes - Firefighter 3D	Released:	2015	SINGLE(400x241)	EXACT
+Real Heroes - Firefighter 3D (USA)	Real Heroes - Firefighter 3D	Released:	2015	SINGLE(400x241)	EXACT
+Reel Fishing Paradise 3D (Europe) (En,Fr,De,Es,It,Pt)	Reel Fishing Paradise 3D	Released:	2012	SINGLE(400x217)	EXACT
+Reel Fishing Paradise 3D (USA)	Reel Fishing Paradise 3D	Released:	2013	SINGLE(400x217)	EXACT
+Regular Show - Mordecai and Rigby in 8-bit Land (Europe)	Regular Show - Mordecai and Rigby in 8-bit Land	Released:	2013	SINGLE(399x238)	EXACT
+Regular Show - Mordecai and Rigby in 8-bit Land (USA)	Regular Show - Mordecai and Rigby in 8-bit Land	Released:	2013	TOP_CROP(400x480->400x240)	EXACT
+Resident Evil - Revelations (Europe) (En,Ja,Fr,De,Es,It)	Resident Evil - Revelations	Released:	2012	SINGLE(400x237)	EXACT
+Resident Evil - Revelations (USA) (En,Ja,Fr,De,Es,It) (Rev 1)	Resident Evil - Revelations	Released:	2013	SINGLE(400x237)	EXACT
+Resident Evil - Revelations (USA) (En,Ja,Fr,De,Es,It)	Resident Evil - Revelations	Released:	2013	SINGLE(400x237)	EXACT
+Resident Evil - Revelations (USA)	Resident Evil - Revelations	Released:	2013	TOP_CROP(400x480->400x240)	EXACT
+Resident Evil - The Mercenaries 3D (Europe) (En,Fr,De,Es,It)	Resident Evil - The Mercenaries 3D	Released:	2011	SINGLE(400x216)	EXACT
+Resident Evil - The Mercenaries 3D (USA) (En,Fr) (Rev 1)	Resident Evil - The Mercenaries 3D	Released:	2011	SINGLE(400x216)	EXACT
+Resident Evil - The Mercenaries 3D (USA) (En,Fr)	Resident Evil - The Mercenaries 3D	Released:	2011	SINGLE(400x216)	EXACT
+Resident Evil - The Mercenaries 3D (USA)	Resident Evil - The Mercenaries 3D	Released:	2011	TOP_CROP(400x480->400x240)	EXACT
+Return to PopoloCrois - A Story of Seasons Fairytale (USA)	Return to PopoloCrois - A Story of Seasons Fairytale	Released:	2016	SINGLE(400x215)	EXACT
+Rhythm Kaitou R - Koutei Napoleon no Isan (Japan)	Rhythm Kaitou R - Koutei Napoleon no Isan	Released:	2013	SINGLE(400x238)	EXACT
+Rhythm Paradise Megamix (Europe) (En,Fr,De,Es,It)	Rhythm Paradise Megamix	Released:	2016	SINGLE(383x223)	EXACT
+Rhythm Tengoku - The Best+ (Japan)	Rhythm Tengoku - The Best+	Released:	2015	SINGLE(383x223)	EXACT
+Rhythm Thief _ the Emperor's Treasure (Europe) (En,Fr,De,Es,It)	Rhythm Thief _ the Emperor's Treasure	Released:	2012	SINGLE(400x238)	FUZZY(rhythm thief and the emperor s treasure)
+Rhythm Thief _ the Emperor's Treasure (USA) (En,Fr,Es)	Rhythm Thief _ the Emperor's Treasure	Released:	2013	SINGLE(400x238)	FUZZY(rhythm thief and the emperor s treasure)
+Ridge Racer 3D (Europe) (En,Fr,De,Es,It)	Ridge Racer 3D	Released:	2011	SINGLE(400x239)	EXACT
+Ridge Racer 3D (Japan) (Rev 2)	Ridge Racer 3D	Released:	2017	SINGLE(400x239)	EXACT
+Ridge Racer 3D (Japan)	Ridge Racer 3D	Released:	2017	SINGLE(400x239)	EXACT
+Ridge Racer 3D (USA) (En,Fr,Es)	Ridge Racer 3D	Released:	2011	SINGLE(400x239)	EXACT
+Riding Stables 3D (Europe) (En,Fr,De,It,Nl,Sv,No,Da)	Riding Stables 3D	Released:	2012	SINGLE(400x218)	EXACT
+Riding Stables 3D - Rivals in the Saddle (Europe) (En,Fr,De,It,Nl,Sv,No,Da) (Rev 1)	Riding Stables 3D - Rivals in the Saddle	Released:		SINGLE(400x218)	UNMATCHED
+Riding Star 3D (Europe) (En,Fr,De,Es,It)	Riding Star 3D	Released:	2014	SINGLE(400x239)	EXACT
+Rise of the Guardians (Europe) (En,Fr,De,Es,It)	Rise of the Guardians	Released:		SINGLE(398x234)	EXACT_NO_YEAR
+Rise of the Guardians (USA) (En,Fr,Es)	Rise of the Guardians	Released:		SINGLE(398x234)	EXACT_NO_YEAR
+River City - Rival Showdown (USA)	River City - Rival Showdown	Released:	2017	SINGLE(400x240)	EXACT
+River City - Tokyo Rumble (USA)	River City - Tokyo Rumble	Released:	2016	SINGLE(400x240)	EXACT
+Rockman Classics Collection (Japan)	Rockman Classics Collection	Released:	2016	SINGLE(400x240)	EXACT
+Rodea the Sky Soldier (Europe) (En,Ja,Fr,De)	Rodea the Sky Soldier	Released:	2015	SINGLE(400x238)	EXACT
+Rodea the Sky Soldier (Japan)	Rodea the Sky Soldier	Released:	2015	SINGLE(400x238)	EXACT
+Rodea the Sky Soldier (Korea)	Rodea the Sky Soldier	Released:	2015	SINGLE(400x238)	EXACT
+Rodea the Sky Soldier (USA)	Rodea the Sky Soldier	Released:	2016	SINGLE(400x238)	EXACT
+RollerCoaster Tycoon 3D (Europe) (En,Fr,De,Es,It)	RollerCoaster Tycoon 3D	Released:	2012	SINGLE(400x239)	EXACT
+RollerCoaster Tycoon 3D (USA)	RollerCoaster Tycoon 3D	Released:	2012	SINGLE(400x239)	EXACT
+Runabout 3D - Drive Impossible (Japan)	Runabout 3D - Drive Impossible	Released:	2013	SINGLE(400x240)	EXACT
+Rune Factory 4 (Japan) (Rev 1)	Rune Factory 4	Released:	2013	SINGLE(344x207)	EXACT
+Rune Factory 4 (Japan)	Rune Factory 4	Released:	2013	SINGLE(344x207)	EXACT
+Rune Factory 4 (USA)	Rune Factory 4	Released:	2013	TOP_CROP(400x480->400x240)	EXACT
+Rusty's Real Deal Baseball (USA)	Rusty's Real Deal Baseball	Released:	2014	SINGLE(500x300)	EXACT
+SD Gundam G Generation 3D (Japan)	SD Gundam G Generation 3D	Released:	2011	SINGLE(400x240)	EXACT
+SEGA 3D Classics Collection (Europe)	SEGA 3D Classics Collection	Released:	2016	SINGLE(400x220)	EXACT
+SEGA 3D Classics Collection (USA)	SEGA 3D Classics Collection	Released:	2016	SINGLE(400x220)	EXACT
+SEGA 3D Fukkoku Archives (Japan)	SEGA 3D Fukkoku Archives	Released:	2014	SINGLE(400x267)	EXACT
+SEGA 3D Fukkoku Archives 2 (Japan)	SEGA 3D Fukkoku Archives 2	Released:	2015	SINGLE(400x220)	EXACT
+SPEC - Kan (Japan)	SPEC - Kan	Released:	2013	SINGLE(400x216)	EXACT
+Safari Quest (Europe) (En,Fr,De,Es,It,Nl)	Safari Quest	Released:	2014	SINGLE(400x239)	EXACT
+Samurai Warriors - Chronicles (Europe)	Samurai Warriors - Chronicles	Released:	2011	SINGLE(400x214)	EXACT
+Samurai Warriors - Chronicles (USA)	Samurai Warriors - Chronicles	Released:	2011	SINGLE(400x214)	EXACT
+San Goku Shi (Japan)	San Goku Shi	Released:	2013	SINGLE(400x218)	EXACT
+Sangokushi 2 (Japan)	Sangokushi 2	Released:	2015	SINGLE(400x219)	EXACT
+Sanrio Characters' Picross (Japan)	Sanrio Characters' Picross	Released:	2018	TOP_CROP(400x480->400x240)	EXACT
+Sayonara Umihara Kawase (Japan)	Sayonara Umihara Kawase	Released:	2013	SINGLE(400x241)	EXACT
+Schlag den Raab - Das 2. Spiel (Germany)	Schlag den Raab - Das 2. Spiel	Released:		SINGLE(400x238)	EXACT_NO_YEAR
+Scooby-Doo! _ Looney Tunes Cartoon Universe - Adventure (USA) (En,Fr,Es,Pt)	Scooby-Doo! _ Looney Tunes Cartoon Universe - Adventure	Released:	2014	SINGLE(400x240)	FUZZY(scooby doo and looney tunes cartoon universe adventure)
+Scribblenauts Unlimited (Europe) (En,Fr,De,Es,It,Nl) (Rev 2)	Scribblenauts Unlimited	Released:	2012	SINGLE(400x218)	EXACT
+Scribblenauts Unlimited (Europe)	Scribblenauts Unlimited	Released:	2012	SINGLE(400x218)	EXACT
+Scribblenauts Unlimited (USA) (En,Fr,Es,Pt)	Scribblenauts Unlimited	Released:	2012	SINGLE(400x218)	EXACT
+Scribblenauts Unlimited (USA)	Scribblenauts Unlimited	Released:	2012	TOP_CROP(400x480->400x240)	EXACT
+Scribblenauts Unmasked - A DC Comics Adventure (Europe)	Scribblenauts Unmasked - A DC Comics Adventure	Released:	2013	SINGLE(357x241)	EXACT
+Scribblenauts Unmasked - A DC Comics Adventure (USA) (En,Fr,Es,Pt)	Scribblenauts Unmasked - A DC Comics Adventure	Released:	2013	SINGLE(357x241)	EXACT
+Secret Agent Files - Miami (Europe) (En,Fr,De,Nl)	Secret Agent Files - Miami	Released:	2013	SINGLE(400x240)	EXACT
+Secret Mysteries in London (Europe) (En,Fr,De,Nl)	Secret Mysteries in London	Released:	2012	SINGLE(400x217)	EXACT
+Secrets of the Titanic (Europe) (En,Fr)	Secrets of the Titanic	Released:	2012	SINGLE(400x215)	EXACT
+Seisou no Amazones (Japan)	Seisou no Amazones	Released:	2013	SINGLE(400x218)	EXACT
+Sekaiju no Meikyuu IV - Denshou no Kyoshin (Japan)	Sekaiju no Meikyuu IV - Denshou no Kyoshin	Released:	2015	SINGLE(400x240)	EXACT
+Sekaiju no Meikyuu V - Nagaki Shinwa no Hate (Japan) (Rev 1)	Sekaiju no Meikyuu V - Nagaki Shinwa no Hate	Released:	2016	SINGLE(400x240)	EXACT
+Sekaiju no Meikyuu X (Japan)	Sekaiju no Meikyuu X	Released:	2018	SINGLE(400x240)	EXACT
+Sekaiju to Fushigi no Dungeon (Japan)	Sekaiju to Fushigi no Dungeon	Released:	2015	SINGLE(400x240)	EXACT
+Sekaiju to Fushigi no Dungeon 2 (Japan)	Sekaiju to Fushigi no Dungeon 2	Released:	2017	SINGLE(400x237)	EXACT
+Sengoku Musou Chronicle (Japan)	Sengoku Musou Chronicle	Released:	2013	SINGLE(400x214)	EXACT
+Sengoku Musou Chronicle 2nd (Japan)	Sengoku Musou Chronicle 2nd	Released:	2012	SINGLE(400x218)	EXACT
+Sengoku Musou Chronicle 3 (Japan)	Sengoku Musou Chronicle 3	Released:	2014	SINGLE(400x217)	EXACT
+Senran Kagura - Shoujo-tachi no Shinei (Japan)	Senran Kagura - Shoujo-tachi no Shinei	Released:	2011	SINGLE(400x237)	EXACT
+Senran Kagura 2 - Deep Crimson (Europe)	Senran Kagura 2 - Deep Crimson	Released:	2015	SINGLE(400x239)	EXACT
+Senran Kagura 2 - Deep Crimson (Korea)	Senran Kagura 2 - Deep Crimson	Released:	2015	SINGLE(400x239)	EXACT
+Senran Kagura 2 - Deep Crimson (USA)	Senran Kagura 2 - Deep Crimson	Released:	2015	SINGLE(400x239)	EXACT
+Senran Kagura 2 - Shinku (Japan)	Senran Kagura 2 - Shinku	Released:	2014	SINGLE(400x239)	EXACT
+Senran Kagura Burst (Europe)	Senran Kagura Burst	Released:	2014	SINGLE(328x241)	EXACT
+Senran Kagura Burst (USA)	Senran Kagura Burst	Released:	2013	TOP_CROP(400x480->400x240)	EXACT
+Senran Kagura Burst - Guren no Shoujo-tachi (Japan) (Rev 1)	Senran Kagura Burst - Guren no Shoujo-tachi	Released:	2013	SINGLE(328x241)	EXACT
+Senran Kagura Burst - Guren no Shoujo-tachi (Japan)	Senran Kagura Burst - Guren no Shoujo-tachi	Released:	2013	SINGLE(328x241)	EXACT
+Sentouchu - Densetsu no Shinobi to Survival Battle! (Japan)	Sentouchu - Densetsu no Shinobi to Survival Battle!	Released:	2013	SINGLE(400x220)	EXACT
+Shanghai 3D Cube (Japan)	Shanghai 3D Cube	Released:	2011	SINGLE(396x216)	EXACT
+Shanghai Mahjong (Europe) (En,Fr,De,Es,It,Nl)	Shanghai Mahjong	Released:	2015	SINGLE(400x239)	EXACT
+Shantae - Kaizoku no Noroi (Japan)	Shantae - Kaizoku no Noroi	Released:	2015	SINGLE(400x240)	EXACT
+Shantae and the Pirate's Curse (Europe) (En,Fr,De,Es,It)	Shantae and the Pirate's Curse	Released:	2016	SINGLE(400x240)	EXACT
+Shantae and the Pirate's Curse (USA)	Shantae and the Pirate's Curse	Released:	2016	TOP_CROP(512x614->512x307)	EXACT
+Sherlock Holmes - The Mystery of the Frozen City (Europe) (En,Fr,De,Es,It,Nl)	Sherlock Holmes - The Mystery of the Frozen City	Released:	2013	SINGLE(362x241)	EXACT
+Sherlock Holmes Puzzle City (Japan)	Sherlock Holmes Puzzle City	Released:	2014	SINGLE(362x241)	EXACT
+Shifting World (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru)	Shifting World	Released:	2013	SINGLE(399x215)	EXACT
+Shifting World (USA) (En,Fr,Es)	Shifting World	Released:	2013	SINGLE(399x215)	EXACT
+Shifting World - Shiro to Kuro no Meikyuu (Japan)	Shifting World - Shiro to Kuro no Meikyuu	Released:	2012	SINGLE(399x215)	EXACT
+Shin Egokoro Kyoushitsu (Japan)	Shin Egokoro Kyoushitsu	Released:	2012	SINGLE(400x216)	EXACT
+Shin Hikari Shinwa - Palutena no Kagami (Japan) (Rev 1)	Shin Hikari Shinwa - Palutena no Kagami	Released:	2013	SINGLE(320x237)	EXACT
+Shin Hikari Shinwa - Palutena no Kagami (Japan)	Shin Hikari Shinwa - Palutena no Kagami	Released:	2013	SINGLE(320x237)	EXACT
+Shin Megami Tensei - Deep Strange Journey (Japan)	Shin Megami Tensei - Deep Strange Journey	Released:	2017	SINGLE(400x240)	EXACT
+Shin Megami Tensei - Devil Summoner - Soul Hackers (Europe)	Shin Megami Tensei - Devil Summoner - Soul Hackers	Released:	2013	SINGLE(336x243)	EXACT
+Shin Megami Tensei - Devil Summoner - Soul Hackers (USA)	Shin Megami Tensei - Devil Summoner - Soul Hackers	Released:	2013	TOP_CROP(400x480->400x240)	EXACT
+Shin Megami Tensei - Devil Survivor 2 - Record Breaker (Europe)	Shin Megami Tensei - Devil Survivor 2 - Record Breaker	Released:	2015	SINGLE(343x207)	EXACT
+Shin Megami Tensei - Devil Survivor 2 - Record Breaker (USA)	Shin Megami Tensei - Devil Survivor 2 - Record Breaker	Released:	2015	TOP_CROP(400x480->400x240)	EXACT
+Shin Megami Tensei - Devil Survivor Overclocked (Europe) (Rev 1)	Shin Megami Tensei - Devil Survivor Overclocked	Released:	2013	SINGLE(400x216)	EXACT
+Shin Megami Tensei - Devil Survivor Overclocked (Europe)	Shin Megami Tensei - Devil Survivor Overclocked	Released:	2013	SINGLE(400x216)	EXACT
+Shin Megami Tensei - Devil Survivor Overclocked (USA) (Rev 1)	Shin Megami Tensei - Devil Survivor Overclocked	Released:	2013	SINGLE(400x216)	EXACT
+Shin Megami Tensei - Devil Survivor Overclocked (USA)	Shin Megami Tensei - Devil Survivor Overclocked	Released:	2013	SINGLE(400x216)	EXACT
+Shin Megami Tensei - Strange Journey Redux (Europe)	Shin Megami Tensei - Strange Journey Redux	Released:	2018	SINGLE(400x240)	EXACT
+Shin Megami Tensei - Strange Journey Redux (USA)	Shin Megami Tensei - Strange Journey Redux	Released:	2018	SINGLE(400x240)	EXACT
+Shin Megami Tensei IV (Japan)	Shin Megami Tensei IV	Released:	2013	SINGLE(400x216)	EXACT
+Shin Megami Tensei IV (Korea)	Shin Megami Tensei IV	Released:	2013	SINGLE(400x240)	EXACT
+Shin Megami Tensei IV (Taiwan) (Ja)	Shin Megami Tensei IV	Released:	2013	SINGLE(400x240)	EXACT
+Shin Megami Tensei IV (USA)	Shin Megami Tensei IV	Released:	2013	TOP_CROP(400x480->400x240)	EXACT
+Shin Megami Tensei IV - Apocalypse (Europe)	Shin Megami Tensei IV - Apocalypse	Released:	2016	SINGLE(400x240)	EXACT
+Shin Megami Tensei IV - Apocalypse (USA)	Shin Megami Tensei IV - Apocalypse	Released:	2016	TOP_CROP(400x480->400x240)	EXACT
+Shin Megami Tensei IV - Final (Japan)	Shin Megami Tensei IV - Final	Released:	2016	SINGLE(400x216)	EXACT
+Shin Megami Tensei_ Strange Journey Redux (USA)	Shin Megami Tensei_ Strange Journey Redux	Released:	2018	TOP_CROP(400x480->400x240)	EXACT
+Shin Rorona no Atelier Hajimari no Monogatari - Arland no Renkinjutsushi (Japan)	Shin Rorona no Atelier Hajimari no Monogatari - Arland no Renkinjutsushi	Released:	2015	SINGLE(399x241)	EXACT
+Shin Sekaiju no Meikyuu - Millennium no Shoujo (Japan)	Shin Sekaiju no Meikyuu - Millennium no Shoujo	Released:	2013	SINGLE(400x240)	EXACT
+Shin Sekaiju no Meikyuu 2 - Fafnir no Kishi (Japan)	Shin Sekaiju no Meikyuu 2 - Fafnir no Kishi	Released:	2014	SINGLE(400x240)	EXACT
+Shin Tennis no Oujisama - Go to the top (Japan)	Shin Tennis no Oujisama - Go to the top	Released:	2015	SINGLE(400x240)	EXACT
+Shingeki no Kyojin - Jinrui Saigo no Tsubasa (Japan) (Rev 1)	Shingeki no Kyojin - Jinrui Saigo no Tsubasa	Released:	2013	SINGLE(400x216)	EXACT
+Shingeki no Kyojin - Jinrui Saigo no Tsubasa (Japan)	Shingeki no Kyojin - Jinrui Saigo no Tsubasa	Released:	2013	SINGLE(400x216)	EXACT
+Shingeki no Kyojin - Jinrui Saigo no Tsubasa CHAIN (Japan) (Rev 1)	Shingeki no Kyojin - Jinrui Saigo no Tsubasa CHAIN	Released:	2014	SINGLE(400x238)	EXACT
+Shingeki no Kyojin - Jinrui Saigo no Tsubasa CHAIN (Japan)	Shingeki no Kyojin - Jinrui Saigo no Tsubasa CHAIN	Released:	2014	SINGLE(400x238)	EXACT
+Shinobi (Europe) (En,Fr,De,Es,It)	Shinobi	Released:	2011	SINGLE(320x239)	EXACT
+Shinobi (USA) (En,Fr,Es)	Shinobi	Released:	2011	SINGLE(320x239)	EXACT
+Shinobi 3D (Japan)	Shinobi 3D	Released:	2011	SINGLE(320x239)	EXACT
+Shinrei Camera - Tsuiteru Techou (Japan)	Shinrei Camera - Tsuiteru Techou	Released:	2012	SINGLE(400x216)	EXACT
+Shokugeki no Soma - Yuujou to Kizuna no Hitosara (Japan)	Shokugeki no Soma - Yuujou to Kizuna no Hitosara	Released:	2018	SINGLE(400x217)	EXACT
+Shoshinsha kara Nippon Ichi made - Soroban, Anzan, Flash Anzan (Japan)	Shoshinsha kara Nippon Ichi made - Soroban, Anzan, Flash Anzan	Released:	2013	SINGLE(400x238)	EXACT
+Shovel Knight (Europe) (En,Fr,De,Es,It)	Shovel Knight	Released:	2015	SINGLE(319x237)	EXACT
+Shovel Knight (Japan)	Shovel Knight	Released:	2018	SINGLE(319x237)	EXACT
+Shovel Knight (USA)	Shovel Knight	Released:	2014	TOP_CROP(400x480->400x240)	EXACT
+Simple Series for Nintendo 3DS Vol. 1 - The Mahjong (Japan)	Simple Series for Nintendo 3DS Vol. 1 - The Mahjong	Released:	2014	SINGLE(400x219)	EXACT
+Simple Series for Nintendo 3DS Vol. 3 - The Misshitsu Kara no Dasshutsu Archives 2 (Japan)	Simple Series for Nintendo 3DS Vol. 3 - The Misshitsu Kara no Dasshutsu Archives 2	Released:	2016	SINGLE(400x215)	EXACT
+Sims 3, The (Europe) (En,Fr,De,Es,It,Nl)	Sims 3, The	Released:	2011	SINGLE(318x237)	EXACT
+Sims 3, The (Japan)	Sims 3, The	Released:	2011	SINGLE(318x237)	EXACT
+Sims 3, The (USA) (En,Fr,Es)	Sims 3, The	Released:	2011	SINGLE(318x237)	EXACT
+Sims 3, The - Pets (Europe) (En,Fr,De,Es,It,Nl)	Sims 3, The - Pets	Released:	2011	SINGLE(316x237)	EXACT
+Sims 3, The - Pets (Japan)	Sims 3, The - Pets	Released:	2011	SINGLE(316x237)	EXACT
+Sims 3, The - Pets (USA) (En,Fr,Es)	Sims 3, The - Pets	Released:	2011	SINGLE(316x237)	EXACT
+Skylanders - Spyro no Daibouken (Japan)	Skylanders - Spyro no Daibouken	Released:	2013	SINGLE(400x202)	EXACT
+Skylanders - Spyro's Adventure (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)	Skylanders - Spyro's Adventure	Released:	2011	SINGLE(400x202)	EXACT
+Skylanders - Spyro's Adventure (USA) (En,Fr)	Skylanders - Spyro's Adventure	Released:	2011	SINGLE(400x202)	EXACT
+Skylanders Giants (Europe) (En,Fr,De,Es,It,Nl)	Skylanders Giants	Released:	2012	SINGLE(400x240)	EXACT
+Skylanders Giants (Europe) (Sv,No,Da,Fi)	Skylanders Giants	Released:	2012	SINGLE(400x240)	EXACT
+Skylanders Giants (USA) (En,Fr,Es)	Skylanders Giants	Released:	2011	SINGLE(400x240)	EXACT
+Skylanders SuperChargers Racing (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)	Skylanders SuperChargers Racing	Released:	2015	SINGLE(400x240)	EXACT
+Skylanders SuperChargers Racing (USA)	Skylanders SuperChargers Racing	Released:	2015	SINGLE(400x240)	EXACT
+Skylanders Swap Force (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)	Skylanders Swap Force	Released:	2013	SINGLE(400x240)	EXACT
+Skylanders Swap Force (USA) (En,Fr,Es,Pt)	Skylanders Swap Force	Released:	2011	SINGLE(400x240)	EXACT
+Skylanders Trap Team (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)	Skylanders Trap Team	Released:	2014	SINGLE(400x240)	EXACT
+Skylanders Trap Team (USA) (En,Fr,Es,Pt)	Skylanders Trap Team	Released:	2014	SINGLE(400x240)	EXACT
+Slime Mori Mori Dragon Quest 3 - Daikaizoku to Shippo Dan (Japan)	Slime Mori Mori Dragon Quest 3 - Daikaizoku to Shippo Dan	Released:	2011	SINGLE(397x219)	EXACT
+Smile Precure! Lets Go! Marchen World (Japan)	Smile Precure! Lets Go! Marchen World	Released:	2012	SINGLE(400x239)	EXACT
+SmileBASIC (USA)	SmileBASIC	Released:	2018	TOP_CROP(400x480->400x240)	EXACT
+Smurfs, The (Europe) (En,Fr,De,Es,It,Nl)	Smurfs, The	Released:	2015	SINGLE(400x216)	EXACT
+Smurfs, The (USA)	Smurfs, The	Released:	2015	SINGLE(400x216)	EXACT
+Soni Pro (Japan)	Soni Pro	Released:	2014	SINGLE(512x306)	EXACT
+Sonic - Lost World (Europe) (En,Fr,De,Es,It)	Sonic - Lost World	Released:	2013	SINGLE(400x239)	EXACT
+Sonic - Lost World (Japan)	Sonic - Lost World	Released:	2013	SINGLE(400x239)	EXACT
+Sonic - Lost World (USA) (En,Fr,Es)	Sonic - Lost World	Released:	2013	SINGLE(400x239)	EXACT
+Sonic - Lost World (USA)	Sonic - Lost World	Released:	2013	TOP_CROP(400x480->400x240)	EXACT
+Sonic Boom - Fire _ Ice (Europe) (En,Fr,De,Es,It)	Sonic Boom - Fire _ Ice	Released:	2016	SINGLE(400x240)	FUZZY(sonic boom fire and ice)
+Sonic Boom - Fire _ Ice (USA) (En,Fr,Es)	Sonic Boom - Fire _ Ice	Released:	2016	SINGLE(400x240)	FUZZY(sonic boom fire and ice)
+Sonic Boom - Shattered Crystal (Europe) (En,Fr,De,Es,It)	Sonic Boom - Shattered Crystal	Released:	2014	SINGLE(398x218)	EXACT
+Sonic Boom - Shattered Crystal (USA)	Sonic Boom - Shattered Crystal	Released:	2014	SINGLE(398x218)	EXACT
+Sonic Generations (Europe) (En,Fr,De,Es,It) (Rev 1)	Sonic Generations	Released:	2011	SINGLE(400x240)	EXACT
+Sonic Generations (Europe) (En,Fr,De,Es,It)	Sonic Generations	Released:	2011	SINGLE(400x240)	EXACT
+Sonic Generations (USA) (En,Fr,Es) (Rev 1)	Sonic Generations	Released:	2013	SINGLE(400x240)	EXACT
+Sonic Generations (USA) (En,Fr,Es)	Sonic Generations	Released:	2013	SINGLE(400x240)	EXACT
+Sonic Generations - Ao no Bouken (Japan)	Sonic Generations - Ao no Bouken	Released:	2013	SINGLE(400x240)	EXACT
+Sonic Toon - Fire _ Ice (Japan)	Sonic Toon - Fire _ Ice	Released:	2016	SINGLE(400x240)	FUZZY(sonic toon fire and ice)
+Sonic Toon - Island Adventure (Japan)	Sonic Toon - Island Adventure	Released:	2014	SINGLE(398x218)	EXACT
+Sonic _ All-Stars Racing Transformed (Europe) (En,Fr,De,Es,It)	Sonic _ All-Stars Racing Transformed	Released:	2013	SINGLE(400x217)	FUZZY(sonic and all stars racing transformed)
+Sonic _ All-Stars Racing Transformed (USA) (En,Fr,Es)	Sonic _ All-Stars Racing Transformed	Released:	2013	SINGLE(400x217)	FUZZY(sonic and all stars racing transformed)
+Sonic _ All-Stars Racing Transformed (USA)	Sonic _ All-Stars Racing Transformed	Released:	2013	TOP_CROP(400x480->400x240)	FUZZY(sonic and all stars racing transformed)
+Soroban - Anzan - Flash Anzan Kanzenban (Japan)	Soroban - Anzan - Flash Anzan Kanzenban	Released:	2014	SINGLE(399x241)	EXACT
+Sousaku Alice to Oujisama! (Japan)	Sousaku Alice to Oujisama!	Released:	2015	SINGLE(310x223)	EXACT
+Spider-Man - Aux Frontieres du Temps (France)	Spider-Man - Aux Frontieres du Temps	Released:		SINGLE(400x221)	EXACT_NO_YEAR
+Spider-Man - Edge of Time (Canada)	Spider-Man - Edge of Time	Released:	2022	SINGLE(400x221)	EXACT
+Spider-Man - Edge of Time (Europe) (En,De,Es,It)	Spider-Man - Edge of Time	Released:	2022	SINGLE(400x221)	EXACT
+Spider-Man - Edge of Time (USA)	Spider-Man - Edge of Time	Released:	2022	SINGLE(400x221)	EXACT
+Spirit Camera - The Cursed Memoir (Europe) (En,Fr,De,Es,It)	Spirit Camera - The Cursed Memoir	Released:	2012	SINGLE(400x216)	EXACT
+Spirit Camera - The Cursed Memoir (USA)	Spirit Camera - The Cursed Memoir	Released:	2012	SINGLE(400x216)	EXACT
+SpongeBob HeroPants (Europe) (En,Fr,De,It)	SpongeBob HeroPants	Released:		SINGLE(332x237)	EXACT_NO_YEAR
+SpongeBob HeroPants (USA)	SpongeBob HeroPants	Released:		SINGLE(332x237)	EXACT_NO_YEAR
+SpongeBob SquarePants - Plankton's Robotic Revenge (Europe) (En,Fr,De,Es,It,Nl,Sv)	SpongeBob SquarePants - Plankton's Robotic Revenge	Released:	2013	SINGLE(400x240)	EXACT
+SpongeBob SquarePants - Plankton's Robotic Revenge (USA) (En,Fr)	SpongeBob SquarePants - Plankton's Robotic Revenge	Released:	2013	SINGLE(400x240)	EXACT
+SpongeBob SquigglePants (Europe) (En,Fr,De,Es,It,Nl) (Rev 1)	SpongeBob SquigglePants	Released:		SINGLE(400x242)	EXACT_NO_YEAR
+SpongeBob SquigglePants (Europe) (En,Fr,De,Es,It,Nl)	SpongeBob SquigglePants	Released:		SINGLE(400x242)	EXACT_NO_YEAR
+SpongeBob SquigglePants 3D (USA) (En,Fr,Es) (Rev 1)	SpongeBob SquigglePants 3D	Released:		SINGLE(400x242)	EXACT_NO_YEAR
+SpongeBob SquigglePants 3D (USA) (En,Fr,Es)	SpongeBob SquigglePants 3D	Released:		SINGLE(400x242)	EXACT_NO_YEAR
+Sports Island 3D (Europe) (En,Fr,De,Es,It)	Sports Island 3D	Released:	2011	SINGLE(400x220)	EXACT
+Spot the Differences (Europe) (En,Fr,De,Es,It,Nl)	Spot the Differences	Released:	2014	SINGLE(400x239)	EXACT
+Spy Hunter (Europe) (En,Fr,De,Es,It,Nl)	Spy Hunter	Released:		SINGLE(400x220)	EXACT_NO_YEAR
+Spy Hunter (USA) (En,Fr,Es)	Spy Hunter	Released:		SINGLE(400x220)	EXACT_NO_YEAR
+Star Fox 64 3D (Europe) (En,Fr,De,Es,It) (Rev 2)	Star Fox 64 3D	Released:	2011	SINGLE(399x219)	EXACT
+Star Fox 64 3D (Europe) (En,Fr,De,Es,It) (Rev 3)	Star Fox 64 3D	Released:	2011	SINGLE(399x219)	EXACT
+Star Fox 64 3D (Japan) (Rev 1)	Star Fox 64 3D	Released:	2012	SINGLE(399x219)	EXACT
+Star Fox 64 3D (Japan) (Rev 3)	Star Fox 64 3D	Released:	2012	SINGLE(399x219)	EXACT
+Star Fox 64 3D (Korea)	Star Fox 64 3D	Released:	2012	SINGLE(399x219)	EXACT
+Star Fox 64 3D (Taiwan) (Rev 1) (Tw, Cn Region Lock)	Star Fox 64 3D	Released:	2012	SINGLE(399x219)	EXACT
+Star Fox 64 3D (USA) (En,Fr,Es) (Rev 2)	Star Fox 64 3D	Released:	2012	TOP_CROP(512x614->512x307)	EXACT
+Star Fox 64 3D (USA) (En,Fr,Es) (Rev 3)	Star Fox 64 3D	Released:	2012	SINGLE(399x219)	EXACT
+Starry Sky - In Autumn 3D (Japan)	Starry Sky - In Autumn 3D	Released:	2013	SINGLE(400x239)	EXACT
+Starry Sky - In Spring 3D (Japan)	Starry Sky - In Spring 3D	Released:	2013	SINGLE(400x238)	EXACT
+Starry Sky - In Summer 3D (Japan)	Starry Sky - In Summer 3D	Released:	2013	SINGLE(400x218)	EXACT
+Starry Sky - In Winter 3D (Japan)	Starry Sky - In Winter 3D	Released:	2013	SINGLE(400x239)	EXACT
+Steamworld Dig (USA)	Steamworld Dig	Released:	2013	SINGLE(500x300)	EXACT
+Steel Diver (Europe) (En,Fr,De,Es,It)	Steel Diver	Released:	2011	SINGLE(333x236)	EXACT
+Steel Diver (Japan)	Steel Diver	Released:	2011	SINGLE(333x236)	EXACT
+Steel Diver (USA) (En,Fr,Es)	Steel Diver	Released:	2011	SINGLE(333x236)	EXACT
+Stella Glow (Europe)	Stella Glow	Released:	2016	SINGLE(400x239)	EXACT
+Stella Glow (Japan)	Stella Glow	Released:	2015	SINGLE(400x239)	EXACT
+Stella Glow (USA)	Stella Glow	Released:	2015	TOP_CROP(400x480->400x240)	EXACT
+Sternenschweif 3D - Das Geheimnis im Zauberwald (Germany)	Sternenschweif 3D - Das Geheimnis im Zauberwald	Released:	2014	SINGLE(322x238)	EXACT
+Story of Seasons (Europe) (En,Fr,De,Es,It)	Story of Seasons	Released:	2015	SINGLE(400x240)	EXACT
+Story of Seasons (USA)	Story of Seasons	Released:	2015	TOP_CROP(512x614->512x307)	EXACT
+Story of Seasons - Trio of Towns (Europe) (En,Fr,De,Es,It)	Story of Seasons - Trio of Towns	Released:	2018	SINGLE(400x240)	EXACT
+Story of Seasons - Trio of Towns (USA)	Story of Seasons - Trio of Towns	Released:	2017	TOP_CROP(512x614->512x307)	EXACT
+Style Savvy - Fashion Forward (USA)	Style Savvy - Fashion Forward	Released:	2016	SINGLE(400x240)	EXACT
+Style Savvy - Trendsetters (USA)	Style Savvy - Trendsetters	Released:	2012	SINGLE(400x240)	EXACT
+Sudoku + 7 Other Complex Puzzles by Nikoli (Europe)	Sudoku + 7 Other Complex Puzzles by Nikoli	Released:	2011	SINGLE(399x215)	EXACT
+Sudoku - The Puzzle Game Collection (Europe) (En,Fr,De,Es,It)	Sudoku - The Puzzle Game Collection	Released:	2011	SINGLE(394x215)	EXACT
+Sudoku by Nikoli (USA)	Sudoku by Nikoli	Released:	2012	TOP_CROP(400x480->400x240)	EXACT
+Sudoku to 3-Tsu no Puzzle - Nikoli no Puzzle Variety (Japan)	Sudoku to 3-Tsu no Puzzle - Nikoli no Puzzle Variety	Released:	2011	SINGLE(394x215)	EXACT
+Sumikko Gurashi - Koko ga Ochitsukundesu (Japan) (Rev 2)	Sumikko Gurashi - Koko ga Ochitsukundesu	Released:	2014	SINGLE(318x240)	EXACT
+Sumikko Gurashi - Koko ga Ochitsukundesu (Japan)	Sumikko Gurashi - Koko ga Ochitsukundesu	Released:	2014	SINGLE(318x240)	EXACT
+Sumikko Gurashi - Omise Hajimerundesu (Japan) (Rev 1)	Sumikko Gurashi - Omise Hajimerundesu	Released:	2015	SINGLE(400x213)	EXACT
+Sumikko Gurashi - Omise Hajimerundesu (Japan)	Sumikko Gurashi - Omise Hajimerundesu	Released:	2015	SINGLE(400x213)	EXACT
+Super Black Bass - 3D Fight (Japan)	Super Black Bass - 3D Fight	Released:	2011	SINGLE(359x235)	EXACT
+Super Black Bass 3D (Europe) (En,Fr,De)	Super Black Bass 3D	Released:	2013	SINGLE(359x235)	EXACT
+Super Black Bass 3D (USA)	Super Black Bass 3D	Released:	2013	SINGLE(359x235)	EXACT
+Super Mario 3D Land (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (Rev 1)	Super Mario 3D Land	Released:	2012	SINGLE(357x238)	EXACT
+Super Mario 3D Land (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (Rev 2)	Super Mario 3D Land	Released:	2012	SINGLE(357x238)	EXACT
+Super Mario 3D Land (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru)	Super Mario 3D Land	Released:	2012	SINGLE(357x238)	EXACT
+Super Mario 3D Land (Japan) (Rev 1)	Super Mario 3D Land	Released:	2012	SINGLE(357x238)	EXACT
+Super Mario 3D Land (Japan) (Rev 2)	Super Mario 3D Land	Released:	2012	SINGLE(357x238)	EXACT
+Super Mario 3D Land (Japan)	Super Mario 3D Land	Released:	2012	SINGLE(357x238)	EXACT
+Super Mario 3D Land (Korea)	Super Mario 3D Land	Released:	2012	SINGLE(357x238)	EXACT
+Super Mario 3D Land (Taiwan) (Jp Region Lock)	Super Mario 3D Land	Released:	2012	SINGLE(357x238)	EXACT
+Super Mario 3D Land (Taiwan)	Super Mario 3D Land	Released:	2012	SINGLE(357x238)	EXACT
+Super Mario 3D Land (USA) (En,Fr,Es)	Super Mario 3D Land	Released:	2012	TOP_CROP(512x614->512x307)	EXACT
+Super Mario Bros. 2 (USA)	Super Mario Bros. 2	Released:	2013	TOP_CROP(328x300->328x197)	EXACT
+Super Mario Bros. 2 The Lost Levels (Japan)	Super Mario Bros. 2 The Lost Levels	Released:	2012	TOP_CROP(400x480->400x240)	EXACT
+Super Mario Bros. 3 (Europe)	Super Mario Bros. 3	Released:	2013	TOP_CROP(400x480->400x240)	EXACT
+Super Mario Maker for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (Rev 2)	Super Mario Maker for Nintendo 3DS	Released:	2016	SINGLE(400x240)	EXACT
+Super Mario Maker for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (Rev 3)	Super Mario Maker for Nintendo 3DS	Released:	2016	SINGLE(400x240)	EXACT
+Super Mario Maker for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru)	Super Mario Maker for Nintendo 3DS	Released:	2016	SINGLE(400x240)	EXACT
+Super Mario Maker for Nintendo 3DS (Japan) (Rev 2)	Super Mario Maker for Nintendo 3DS	Released:	2016	SINGLE(400x240)	EXACT
+Super Mario Maker for Nintendo 3DS (Japan) (Rev 3)	Super Mario Maker for Nintendo 3DS	Released:	2016	SINGLE(400x240)	EXACT
+Super Mario Maker for Nintendo 3DS (Japan)	Super Mario Maker for Nintendo 3DS	Released:	2016	SINGLE(400x240)	EXACT
+Super Mario Maker for Nintendo 3DS (Korea) (Rev 1)	Super Mario Maker for Nintendo 3DS	Released:	2021	SINGLE(400x240)	EXACT
+Super Mario Maker for Nintendo 3DS (USA) (En,Fr,Es) (Rev 2)	Super Mario Maker for Nintendo 3DS	Released:	2017	SINGLE(400x240)	EXACT
+Super Mario Maker for Nintendo 3DS (USA) (En,Fr,Es) (Rev 3)	Super Mario Maker for Nintendo 3DS	Released:	2017	SINGLE(400x240)	EXACT
+Super Mario Maker for Nintendo 3DS (USA)	Super Mario Maker for Nintendo 3DS	Released:	2017	TOP_CROP(400x480->400x240)	EXACT
+Super Monkey Ball 3D (Europe) (En,Fr,De,Es,It)	Super Monkey Ball 3D	Released:	2011	SINGLE(399x239)	EXACT
+Super Monkey Ball 3D (Japan)	Super Monkey Ball 3D	Released:	2011	SINGLE(399x239)	EXACT
+Super Monkey Ball 3D (USA) (En,Fr,Es)	Super Monkey Ball 3D	Released:	2011	SINGLE(399x239)	EXACT
+Super Monkey Ball 3D (USA)	Super Monkey Ball 3D	Released:	2011	TOP_CROP(400x480->400x240)	EXACT
+Super Pokemon Rumble (Europe) (En,Fr,De,Es,It) (Rev 1)	Super Pokemon Rumble	Released:	2012	SINGLE(400x241)	FUZZY(super pok mon rumble)
+Super Pokemon Rumble (Europe) (En,Fr,De,Es,It)	Super Pokemon Rumble	Released:	2012	SINGLE(400x241)	FUZZY(super pok mon rumble)
+Super Pokemon Scramble (Japan)	Super Pokemon Scramble	Released:	2013	SINGLE(400x241)	FUZZY(super pok mon scramble)
+Super Robot Taisen BX (Japan) (Rev 1)	Super Robot Taisen BX	Released:	2015	SINGLE(400x221)	EXACT
+Super Robot Taisen UX (Japan)	Super Robot Taisen UX	Released:	2013	TOP_CROP(400x480->400x240)	EXACT
+Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (Rev 1)	Super Smash Bros. for Nintendo 3DS	Released:	2015	SINGLE(400x240)	EXACT
+Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (Rev 10)	Super Smash Bros. for Nintendo 3DS	Released:	2015	SINGLE(400x240)	EXACT
+Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (Rev 11)	Super Smash Bros. for Nintendo 3DS	Released:	2015	SINGLE(400x240)	EXACT
+Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (Rev 3)	Super Smash Bros. for Nintendo 3DS	Released:	2015	SINGLE(400x240)	EXACT
+Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (Rev 4)	Super Smash Bros. for Nintendo 3DS	Released:	2015	SINGLE(400x240)	EXACT
+Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (Rev 5)	Super Smash Bros. for Nintendo 3DS	Released:	2015	SINGLE(400x240)	EXACT
+Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru)	Super Smash Bros. for Nintendo 3DS	Released:	2015	SINGLE(400x240)	EXACT
+Super Smash Bros. for Nintendo 3DS (Korea)	Super Smash Bros. for Nintendo 3DS	Released:	2017	SINGLE(400x240)	EXACT
+Super Smash Bros. for Nintendo 3DS (USA) (En,Fr,Es) (Rev 1)	Super Smash Bros. for Nintendo 3DS	Released:	2015	SINGLE(400x240)	EXACT
+Super Smash Bros. for Nintendo 3DS (USA) (En,Fr,Es) (Rev 10)	Super Smash Bros. for Nintendo 3DS	Released:	2015	SINGLE(400x240)	EXACT
+Super Smash Bros. for Nintendo 3DS (USA) (En,Fr,Es) (Rev 11)	Super Smash Bros. for Nintendo 3DS	Released:	2015	SINGLE(400x240)	EXACT
+Super Smash Bros. for Nintendo 3DS (USA) (En,Fr,Es) (Rev 2)	Super Smash Bros. for Nintendo 3DS	Released:	2015	SINGLE(400x240)	EXACT
+Super Smash Bros. for Nintendo 3DS (USA) (En,Fr,Es) (Rev 3)	Super Smash Bros. for Nintendo 3DS	Released:	2015	SINGLE(400x240)	EXACT
+Super Smash Bros. for Nintendo 3DS (USA) (En,Fr,Es) (Rev 4)	Super Smash Bros. for Nintendo 3DS	Released:	2015	SINGLE(400x240)	EXACT
+Super Smash Bros. for Nintendo 3DS (USA) (En,Fr,Es) (Rev 5)	Super Smash Bros. for Nintendo 3DS	Released:	2015	SINGLE(400x240)	EXACT
+Super Smash Bros. for Nintendo 3DS (USA) (En,Fr,Es) (Rev 6)	Super Smash Bros. for Nintendo 3DS	Released:	2015	SINGLE(400x240)	EXACT
+Super Smash Bros. for Nintendo 3DS (USA) (En,Fr,Es) (Rev 7)	Super Smash Bros. for Nintendo 3DS	Released:	2015	SINGLE(400x240)	EXACT
+Super Smash Bros. for Nintendo 3DS (USA) (En,Fr,Es)	Super Smash Bros. for Nintendo 3DS	Released:	2015	TOP_CROP(512x614->512x307)	EXACT
+Super Street Fighter IV - 3D Edition (Europe) (En,Fr,De,Es,It)	Super Street Fighter IV - 3D Edition	Released:	2011	SINGLE(400x239)	EXACT
+Super Street Fighter IV - 3D Edition (Japan)	Super Street Fighter IV - 3D Edition	Released:	2013	SINGLE(400x239)	EXACT
+Super Street Fighter IV - 3D Edition (USA) (En,Fr,Es)	Super Street Fighter IV - 3D Edition	Released:	2013	SINGLE(400x239)	EXACT
+Survivor 3D - The Ultimate Adventure (Europe) (En,Fr,Es,It,Nl)	Survivor 3D - The Ultimate Adventure	Released:		SINGLE(400x220)	EXACT_NO_YEAR
+Survivor Heroes (Europe) (En,Fr,Es,It,Nl,Sv,No,Da,Tr)	Survivor Heroes	Released:	2014	SINGLE(400x241)	EXACT
+Sushi Striker - The Way of Sushido (Europe) (En,Fr,De,Es,It,Nl)	Sushi Striker - The Way of Sushido	Released:	2018	SINGLE(512x288)	EXACT
+Sushi Striker - The Way of Sushido (USA) (En,Fr,Es)	Sushi Striker - The Way of Sushido	Released:	2018	SINGLE(512x288)	EXACT
+Syunsoku Mezase! Zenkoku Saikyou Runner (Japan)	Syunsoku Mezase! Zenkoku Saikyou Runner	Released:	2014	SINGLE(400x239)	EXACT
+THE DENPA MEN - They Came By Wave (USA)	THE DENPA MEN - They Came By Wave	Released:	2012	TOP_CROP(400x480->400x240)	EXACT
+THE DENPA MEN 2 - Beyond the Waves (USA)	THE DENPA MEN 2 - Beyond the Waves	Released:	2013	TOP_CROP(400x480->400x240)	EXACT
+THE DENPA MEN 3 - The Rise of Digitoll (USA)	THE DENPA MEN 3 - The Rise of Digitoll	Released:	2014	TOP_CROP(400x480->400x240)	EXACT
+TOEIC Test - Chousoku Training (Japan)	TOEIC Test - Chousoku Training	Released:	2012	SINGLE(399x212)	EXACT
+Taiko no Tatsujin - Chibi Dragon to Fushigi na Orb (Japan) (Rev 1)	Taiko no Tatsujin - Chibi Dragon to Fushigi na Orb	Released:	2014	SINGLE(359x238)	EXACT
+Taiko no Tatsujin - Chibi Dragon to Fushigi na Orb (Japan)	Taiko no Tatsujin - Chibi Dragon to Fushigi na Orb	Released:	2014	SINGLE(359x238)	EXACT
+Taiko no Tatsujin - Don to Katsu no Jikuu Daibouken (Japan)	Taiko no Tatsujin - Don to Katsu no Jikuu Daibouken	Released:	2014	TOP_CROP(400x480->400x240)	EXACT
+Tales of the Abyss (Europe)	Tales of the Abyss	Released:	2011	SINGLE(355x239)	EXACT
+Tales of the Abyss (Japan) (Rev 1)	Tales of the Abyss	Released:	2014	SINGLE(355x239)	EXACT
+Tales of the Abyss (Japan)	Tales of the Abyss	Released:	2014	SINGLE(355x239)	EXACT
+Tales of the Abyss (USA)	Tales of the Abyss	Released:	2011	SINGLE(355x239)	EXACT
+Tales of the World - Reve Unitia (Japan)	Tales of the World - Reve Unitia	Released:	2014	SINGLE(400x217)	EXACT
+Tamagotchi no Doki Doki Dream Omisetchi (Japan)	Tamagotchi no Doki Doki Dream Omisetchi	Released:	2013	SINGLE(400x240)	EXACT
+Tamagotchi! Seeshun no Dream School (Japan)	Tamagotchi! Seeshun no Dream School	Released:	2013	SINGLE(400x240)	EXACT
+Tantei Jinguuji Saburo - Fukushuu no Rondo (Japan)	Tantei Jinguuji Saburo - Fukushuu no Rondo	Released:	2012	SINGLE(400x241)	EXACT
+Tantei Jinguuji Saburou - Ghost of the Dusk (Japan)	Tantei Jinguuji Saburou - Ghost of the Dusk	Released:	2017	SINGLE(400x240)	EXACT
+Tappingo (Europe)	Tappingo	Released:	2014	TOP_CROP(400x480->400x240)	EXACT
+Teddy Together (Europe) (En,Fr,De,Es,It)	Teddy Together	Released:	2016	SINGLE(354x241)	EXACT
+Teenage Mutant Ninja Turtles (Europe) (En,Fr,De,Es,It,Nl,Sv)	Teenage Mutant Ninja Turtles	Released:		SINGLE(400x240)	EXACT_NO_YEAR
+Teenage Mutant Ninja Turtles (USA) (En,Fr)	Teenage Mutant Ninja Turtles	Released:		SINGLE(400x240)	EXACT_NO_YEAR
+Teenage Mutant Ninja Turtles - Danger of the Ooze (Europe) (En,Fr,De,Es,It,Nl,Sv)	Teenage Mutant Ninja Turtles - Danger of the Ooze	Released:		SINGLE(358x241)	EXACT_NO_YEAR
+Teenage Mutant Ninja Turtles - Danger of the Ooze (USA)	Teenage Mutant Ninja Turtles - Danger of the Ooze	Released:		SINGLE(358x241)	EXACT_NO_YEAR
+Teenage Mutant Ninja Turtles - Master Splinter's Training Pack (Europe) (En,Fr,De,Es,It,Nl,Sv)	Teenage Mutant Ninja Turtles - Master Splinter's Training Pack	Released:	2015	SINGLE(400x237)	EXACT
+Teenage Mutant Ninja Turtles - Master Splinter's Training Pack (USA) (En,Fr)	Teenage Mutant Ninja Turtles - Master Splinter's Training Pack	Released:	2015	SINGLE(400x237)	EXACT
+Tekken 3D - Prime Edition (Europe) (En,Fr,De,Es,It)	Tekken 3D - Prime Edition	Released:	2012	SINGLE(398x216)	EXACT
+Tekken 3D - Prime Edition (Japan)	Tekken 3D - Prime Edition	Released:	2012	SINGLE(398x216)	EXACT
+Tekken 3D - Prime Edition (Korea)	Tekken 3D - Prime Edition	Released:	2012	SINGLE(398x216)	EXACT
+Tekken 3D - Prime Edition (USA) (En,Fr,Es)	Tekken 3D - Prime Edition	Released:	2012	SINGLE(398x216)	EXACT
+Tenkai Knights - Brave Battle (Europe) (En,Fr,De,Es,It)	Tenkai Knights - Brave Battle	Released:	2014	SINGLE(399x239)	EXACT
+Tenkai Knights - Brave Battle (Japan)	Tenkai Knights - Brave Battle	Released:	2014	SINGLE(399x239)	EXACT
+Tenkai Knights - Brave Battle (USA) (En,Fr,Es)	Tenkai Knights - Brave Battle	Released:	2014	SINGLE(399x239)	EXACT
+Terra Formars - Akaki Hoshi no Gekitou (Japan)	Terra Formars - Akaki Hoshi no Gekitou	Released:	2015	SINGLE(400x239)	EXACT
+Terraria (Europe) (En,Fr,De,Es,It) (Rev 1)	Terraria	Released:	2015	SINGLE(400x239)	EXACT
+Terraria (Japan)	Terraria	Released:	2016	SINGLE(400x239)	EXACT
+Terraria (USA) (Rev 1)	Terraria	Released:	2016	SINGLE(400x239)	EXACT
+Terraria (USA)	Terraria	Released:	2016	TOP_CROP(400x480->400x240)	EXACT
+Tetris (Europe) (En,Fr,De,Es,It,Nl) (Rev 1)	Tetris	Released:	2011	SINGLE(398x239)	EXACT
+Tetris (Europe) (En,Fr,De,Es,It,Nl)	Tetris	Released:	2011	SINGLE(398x239)	EXACT
+Tetris (Europe)	Tetris	Released:	2011	TOP_CROP(400x480->400x240)	EXACT
+Tetris (Japan)	Tetris	Released:	2011	SINGLE(398x239)	EXACT
+Tetris Axis (USA) (En,Fr,Es)	Tetris Axis	Released:	2011	SINGLE(398x239)	EXACT
+Tetris Ultimate (Europe) (En,Fr,De,Es,It)	Tetris Ultimate	Released:	2014	SINGLE(398x239)	EXACT
+Tetris Ultimate (Europe)	Tetris Ultimate	Released:	2014	TOP_CROP(400x480->400x240)	EXACT
+Tetris Ultimate (USA) (En,Fr,Es,Pt)	Tetris Ultimate	Released:	2014	SINGLE(398x239)	EXACT
+Tetsudou Nippon! Rosen Tabi - Aizu Tetsudou Hen (Japan)	Tetsudou Nippon! Rosen Tabi - Aizu Tetsudou Hen	Released:	2016	SINGLE(400x240)	EXACT
+Tetsudou Nippon! Rosen Tabi - Eizan Densha Hen (Japan)	Tetsudou Nippon! Rosen Tabi - Eizan Densha Hen	Released:	2014	SINGLE(400x223)	EXACT
+Tetsudou Nippon! Rosen Tabi - Joumou Denki Tetsudou Hen (Japan)	Tetsudou Nippon! Rosen Tabi - Joumou Denki Tetsudou Hen	Released:	2015	SINGLE(400x240)	EXACT
+Tetsudou Nippon! Rosen Tabi - Kashima Rinkai Tetsudou Hen (Japan)	Tetsudou Nippon! Rosen Tabi - Kashima Rinkai Tetsudou Hen	Released:	2014	SINGLE(400x239)	EXACT
+Tetsudou Nippon! Rosen Tabi - Nagaragawa Tetsudou Hen (Japan)	Tetsudou Nippon! Rosen Tabi - Nagaragawa Tetsudou Hen	Released:	2016	SINGLE(400x218)	EXACT
+Tetsudou Nippon! Rosen Tabi - Ohmi Tetsudou Hen (Japan)	Tetsudou Nippon! Rosen Tabi - Ohmi Tetsudou Hen	Released:	2015	SINGLE(400x239)	EXACT
+Tetsudou Nippon! Rosen Tabi - Yui Rail-Hen (Japan)	Tetsudou Nippon! Rosen Tabi - Yui Rail-Hen	Released:	2015	SINGLE(400x240)	EXACT
+The Alliance Alive (USA)	The Alliance Alive	Released:	2018	TOP_CROP(400x480->400x240)	EXACT
+The Legend of Dark Witch (USA)	The Legend of Dark Witch	Released:	2014	TOP_CROP(400x480->400x240)	EXACT
+The Legend of Zelda (USA)	The Legend of Zelda	Released:	2012	TOP_CROP(328x300->328x197)	EXACT
+The Legend of Zelda - The Ocarina of Time (USA)	The Legend of Zelda - The Ocarina of Time	Released:	2012	SINGLE(512x307)	FUZZY(the legend of zelda ocarina of time 3d)
+The Sims 3 (USA)	The Sims 3	Released:	2011	TOP_CROP(400x480->400x240)	EXACT
+The Sims 3 - Pets (USA)	The Sims 3 - Pets	Released:	2011	TOP_CROP(400x480->400x240)	EXACT
+Theatrhythm Dragon Quest (Japan)	Theatrhythm Dragon Quest	Released:	2015	TOP_CROP(400x480->400x240)	EXACT
+Theatrhythm Final Fantasy (Europe)	Theatrhythm Final Fantasy	Released:	2012	SINGLE(400x214)	EXACT
+Theatrhythm Final Fantasy (Japan)	Theatrhythm Final Fantasy	Released:	2012	SINGLE(400x214)	EXACT
+Theatrhythm Final Fantasy (USA)	Theatrhythm Final Fantasy	Released:	2012	SINGLE(400x214)	EXACT
+Theatrhythm Final Fantasy - Curtain Call (Europe)	Theatrhythm Final Fantasy - Curtain Call	Released:	2014	SINGLE(400x222)	EXACT
+Theatrhythm Final Fantasy - Curtain Call (Japan)	Theatrhythm Final Fantasy - Curtain Call	Released:	2014	SINGLE(400x222)	EXACT
+Theatrhythm Final Fantasy - Curtain Call (USA)	Theatrhythm Final Fantasy - Curtain Call	Released:	2014	TOP_CROP(400x480->400x240)	EXACT
+Thomas _ Friends - Steaming around Sodor (Europe) (En,Fr,De,Es,It,Nl)	Thomas _ Friends - Steaming around Sodor	Released:	2015	SINGLE(400x220)	FUZZY(thomas and friends steaming around sodor)
+Thomas to Asonde Oboeru Kotoba to Kazu to ABC (Japan)	Thomas to Asonde Oboeru Kotoba to Kazu to ABC	Released:	2014	SINGLE(400x240)	EXACT
+Thor - God of Thunder (Europe) (En,Fr,De,Es,It)	Thor - God of Thunder	Released:		SINGLE(400x216)	EXACT_NO_YEAR
+Thor - God of Thunder (USA) (En,Fr,Es)	Thor - God of Thunder	Released:		SINGLE(400x216)	EXACT_NO_YEAR
+Tintin no Bouken - Unicorn-Gou no Himitsu (Japan)	Tintin no Bouken - Unicorn-Gou no Himitsu	Released:	2012	SINGLE(400x241)	EXACT
+Tobidase Doubutsu no Mori (Japan) (Rev 1)	Tobidase Doubutsu no Mori	Released:	2016	SINGLE(400x240)	EXACT
+Tobidase Doubutsu no Mori (Japan)	Tobidase Doubutsu no Mori	Released:	2016	SINGLE(400x240)	EXACT
+Tobidase Doubutsu no Mori - amiibo+ (Japan)	Tobidase Doubutsu no Mori - amiibo+	Released:	2016	SINGLE(400x240)	EXACT
+Tobidasu! Puzzle Bobble 3D (Japan)	Tobidasu! Puzzle Bobble 3D	Released:	2011	SINGLE(400x239)	EXACT
+Tohoku Daigaku Karei Igaku Kenkyuusho - Kawashima Ryuuta Kyouju Kanshuu - Monosugoku Nou wo Kitaeru 5-Funkan no Oni Training (Japan)	Tohoku Daigaku Karei Igaku Kenkyuusho - Kawashima Ryuuta Kyouju Kanshuu - Monosugoku Nou wo Kitaeru 5-Funkan no Oni Training	Released:	2012	SINGLE(400x240)	EXACT
+Tohoku Daigaku Karei Igaku Kenkyuusho - Kawashima Ryuuta Kyouju Kanshuu - Monosugoku Nou wo Kitaeru 5-Funkan no Oni Training (Taiwan) (Tw, Cn Region Lock)	Tohoku Daigaku Karei Igaku Kenkyuusho - Kawashima Ryuuta Kyouju Kanshuu - Monosugoku Nou wo Kitaeru 5-Funkan no Oni Training	Released:	2012	SINGLE(400x240)	EXACT
+Tom Clancy's Ghost Recon - Shadow Wars (Europe) (En,Fr,De,Es,It)	Tom Clancy's Ghost Recon - Shadow Wars	Released:	2013	SINGLE(330x241)	EXACT
+Tom Clancy's Ghost Recon - Shadow Wars (Japan)	Tom Clancy's Ghost Recon - Shadow Wars	Released:	2011	SINGLE(330x241)	EXACT
+Tom Clancy's Ghost Recon - Shadow Wars (USA) (En,Fr,Es)	Tom Clancy's Ghost Recon - Shadow Wars	Released:	2013	SINGLE(330x241)	EXACT
+Tom Clancy's Splinter Cell 3D (Europe) (En,Fr,De,Es,It)	Tom Clancy's Splinter Cell 3D	Released:	2013	SINGLE(400x240)	EXACT
+Tom Clancy's Splinter Cell 3D (Japan)	Tom Clancy's Splinter Cell 3D	Released:	2011	SINGLE(400x240)	EXACT
+Tom Clancy's Splinter Cell 3D (USA) (En,Fr,Es)	Tom Clancy's Splinter Cell 3D	Released:	2013	SINGLE(400x240)	EXACT
+Tom Clancy's Splinter Cell 3D (USA)	Tom Clancy's Splinter Cell 3D	Released:	2013	TOP_CROP(400x480->400x240)	EXACT
+Tomodachi Collection - Shin Seikatsu (Japan) (Rev 1)	Tomodachi Collection - Shin Seikatsu	Released:	2013	SINGLE(400x237)	EXACT
+Tomodachi Collection - Shin Seikatsu (Japan) (Rev 2)	Tomodachi Collection - Shin Seikatsu	Released:	2013	SINGLE(400x237)	EXACT
+Tomodachi Collection - Shin Seikatsu (Japan)	Tomodachi Collection - Shin Seikatsu	Released:	2013	SINGLE(400x237)	EXACT
+Tomodachi Life (Europe) (En,Fr,De,Es,It) (Rev 1)	Tomodachi Life	Released:	2014	SINGLE(400x237)	EXACT
+Tomodachi Life (Europe) (En,Fr,De,Es,It)	Tomodachi Life	Released:	2014	SINGLE(400x237)	EXACT
+Tomodachi Life (Europe) (En,Fr,De,Es,It,Nl) (Rev 2)	Tomodachi Life	Released:	2014	SINGLE(400x237)	EXACT
+Tomodachi Life (USA) (Rev 1)	Tomodachi Life	Released:	2014	SINGLE(400x237)	EXACT
+Tomodachi Life (USA)	Tomodachi Life	Released:	2014	SINGLE(400x237)	EXACT
+Tongari Boushi to Mahou no Machi (Japan)	Tongari Boushi to Mahou no Machi	Released:	2013	SINGLE(399x237)	EXACT
+Top Model 3D (Europe) (En,Fr,De,Es,It,Nl)	Top Model 3D	Released:	2014	SINGLE(399x234)	EXACT
+Top Trumps - NBA All Stars (USA)	Top Trumps - NBA All Stars	Released:		SINGLE(400x240)	EXACT_NO_YEAR
+Toriko - Gourmet Battle! (Japan)	Toriko - Gourmet Battle!	Released:	2013	SINGLE(400x240)	EXACT
+Toriko - Gourmet Monsters! (Japan)	Toriko - Gourmet Monsters!	Released:	2012	SINGLE(357x238)	EXACT
+Toriko - Ultimate Survival (Japan)	Toriko - Ultimate Survival	Released:	2014	SINGLE(400x240)	EXACT
+Touch! Double Pen Sports (Japan)	Touch! Double Pen Sports	Released:	2011	SINGLE(354x237)	EXACT
+Toushin Toshi - Girls Gift RPG (Japan)	Toushin Toshi - Girls Gift RPG	Released:	2014	SINGLE(400x240)	EXACT
+Tousouchuu - Shijou Saikyou no Hunter-tachi Kara Nigekire! (Japan)	Tousouchuu - Shijou Saikyou no Hunter-tachi Kara Nigekire!	Released:	2014	SINGLE(400x219)	EXACT
+Transformers - Dark of the Moon - Stealth Force Edition (Europe) (En,Fr,De,Es,It)	Transformers - Dark of the Moon - Stealth Force Edition	Released:	2011	SINGLE(400x238)	EXACT
+Transformers - Dark of the Moon - Stealth Force Edition (USA) (En,Fr)	Transformers - Dark of the Moon - Stealth Force Edition	Released:	2011	SINGLE(400x238)	EXACT
+Transformers - Rise of the Dark Spark (Europe) (En,Fr,De,Es,It)	Transformers - Rise of the Dark Spark	Released:		SINGLE(400x238)	EXACT_NO_YEAR
+Transformers - Rise of the Dark Spark (USA) (En,Fr)	Transformers - Rise of the Dark Spark	Released:		SINGLE(400x238)	EXACT_NO_YEAR
+Transformers Prime - The Game (Europe) (En,Fr,De,Es,It,Nl,Sv)	Transformers Prime - The Game	Released:		SINGLE(400x219)	EXACT_NO_YEAR
+Transformers Prime - The Game (USA) (En,Fr)	Transformers Prime - The Game	Released:		SINGLE(400x219)	EXACT_NO_YEAR
+Trash Pack, The (Europe)	Trash Pack, The	Released:	2012	SINGLE(400x238)	EXACT
+Trash Pack, The (USA)	Trash Pack, The	Released:	2012	SINGLE(400x238)	EXACT
+Travel Adventures with Hello Kitty (USA)	Travel Adventures with Hello Kitty	Released:	2013	SINGLE(359x238)	EXACT
+Tribe Cool Crew - THE G@ME (Japan)	Tribe Cool Crew - THE G@ME	Released:	2015	SINGLE(400x218)	EXACT
+Turbo - Super Stunt Squad (Europe) (En,Fr,De,Es,It)	Turbo - Super Stunt Squad	Released:	2013	SINGLE(400x218)	EXACT
+Turbo - Super Stunt Squad (USA) (En,Fr,Es)	Turbo - Super Stunt Squad	Released:	2013	SINGLE(400x218)	EXACT
+Twieonawayo Dongmul-ui Sup (Korea) (Rev 1)	Twieonawayo Dongmul-ui Sup	Released:	2013	SINGLE(400x240)	EXACT
+Twieonawayo Dongmul-ui Sup (Korea)	Twieonawayo Dongmul-ui Sup	Released:	2013	SINGLE(400x240)	EXACT
+Twieonawayo Dongmul-ui Sup amiibo+ (Korea)	Twieonawayo Dongmul-ui Sup amiibo+	Released:	2016	SINGLE(400x240)	EXACT
+Ultimate NES Remix (Europe) (En,Fr,De,Es,It)	Ultimate NES Remix	Released:	2014	SINGLE(355x212)	EXACT
+Ultimate NES Remix (USA) (En,Fr,Es)	Ultimate NES Remix	Released:	2014	SINGLE(355x212)	EXACT
+Ultimate NES Remix (USA)	Ultimate NES Remix	Released:	2014	TOP_CROP(400x480->400x240)	EXACT
+UnchainBlades EXXiV (Japan)	UnchainBlades EXXiV	Released:	2013	SINGLE(400x238)	EXACT
+UnchainBlades ReXX (Japan)	UnchainBlades ReXX	Released:	2011	SINGLE(400x239)	EXACT
+Ushimitsu Monstruo - Linze to Mahou no Rhythm (Japan)	Ushimitsu Monstruo - Linze to Mahou no Rhythm	Released:	2011	SINGLE(400x220)	EXACT
+Viking Invasion 2 - Tower Defense (Europe) (En,Fr,De,Es,It)	Viking Invasion 2 - Tower Defense	Released:	2013	SINGLE(400x238)	EXACT
+Virus Shooter XX (Japan)	Virus Shooter XX	Released:	2011	SINGLE(400x238)	EXACT
+Vitamin X - Evolution Plus (Japan)	Vitamin X - Evolution Plus	Released:	2014	SINGLE(394x239)	EXACT
+Vitamin Z Revolution (Japan)	Vitamin Z Revolution	Released:	2014	SINGLE(400x240)	EXACT
+WRC - FIA World Rally Championship (Europe) (En,Fr,De,Es,It)	WRC - FIA World Rally Championship	Released:	2014	SINGLE(400x238)	EXACT
+WWE All Stars (Europe) (En,Fr,De,Es,It)	WWE All Stars	Released:	2011	SINGLE(400x219)	EXACT
+WWE All Stars (USA) (En,Fr,Es)	WWE All Stars	Released:	2011	SINGLE(400x219)	EXACT
+Wagamama Fashion - GirlsMode - Yokubari Sengen (Japan) (Rev 1)	Wagamama Fashion - GirlsMode - Yokubari Sengen	Released:	2014	SINGLE(400x240)	EXACT
+Wan Nyan Doubutsu Byouin - Suteki na Juui-san ni Narou! (Japan)	Wan Nyan Doubutsu Byouin - Suteki na Juui-san ni Narou!	Released:	2015	SINGLE(358x237)	EXACT
+Wan Nyan Doubutsu Byouin 2 (Japan) (Rev 1)	Wan Nyan Doubutsu Byouin 2	Released:	2014	SINGLE(400x238)	EXACT
+Wan Nyan Pet Shop (Japan) (Rev 2)	Wan Nyan Pet Shop	Released:	2014	SINGLE(398x217)	EXACT
+Wan Nyan Pet Shop (Japan) (Rev 3)	Wan Nyan Pet Shop	Released:	2014	SINGLE(398x217)	EXACT
+Wan Nyan Pet Shop (Japan)	Wan Nyan Pet Shop	Released:	2014	SINGLE(398x217)	EXACT
+WarioWare Gold (Europe) (En,Fr,De,Es,It)	WarioWare Gold	Released:	2018	SINGLE(400x240)	EXACT
+WarioWare Gold (USA) (Rev 1)	WarioWare Gold	Released:	2018	SINGLE(400x240)	EXACT
+WarioWare Gold (USA)	WarioWare Gold	Released:	2018	TOP_CROP(400x480->400x240)	EXACT
+Weapon Shop de Omasse (USA)	Weapon Shop de Omasse	Released:	2014	SINGLE(500x300)	EXACT
+Whitakers Present, The - Milton _ Friends 3D (Europe)	Whitakers Present, The - Milton _ Friends 3D	Released:		SINGLE(400x241)	FUZZY_NO_YEAR(the whitakers present milton and friends 3d)
+Winning Eleven 3D Soccer (Japan)	Winning Eleven 3D Soccer	Released:	2011	SINGLE(400x241)	EXACT
+Winter Sports 2012 - Feel the Spirit (Europe) (En,Fr,De,It)	Winter Sports 2012 - Feel the Spirit	Released:	2013	SINGLE(400x240)	EXACT
+Winx Club - Saving Alfea (Europe) (En,Fr,De,Es,It,Pt)	Winx Club - Saving Alfea	Released:	2014	SINGLE(400x238)	EXACT
+Winx Club - Saving Alfea (USA) (En,Fr,Es,Pt)	Winx Club - Saving Alfea	Released:	2014	SINGLE(400x238)	EXACT
+Wipeout - Create and Crash (USA)	Wipeout - Create and Crash	Released:	2013	SINGLE(400x240)	EXACT
+Wipeout 2 (USA)	Wipeout 2	Released:		SINGLE(400x240)	EXACT_NO_YEAR
+Wipeout 3 (USA)	Wipeout 3	Released:		SINGLE(400x240)	EXACT_NO_YEAR
+Woah Dave! (USA)	Woah Dave!	Released:	2014	TOP_CROP(400x480->400x240)	EXACT
+Word Wizard 3D (Europe) (En,Fr,De,Es,It,Nl)	Word Wizard 3D	Released:	2013	SINGLE(400x239)	EXACT
+World Soccer Winning Eleven 2012 (Japan)	World Soccer Winning Eleven 2012	Released:	2011	SINGLE(400x218)	EXACT
+World Soccer Winning Eleven 2013 (Japan)	World Soccer Winning Eleven 2013	Released:	2013	SINGLE(398x220)	EXACT
+World Soccer Winning Eleven 2014 (Japan)	World Soccer Winning Eleven 2014	Released:	2013	SINGLE(400x240)	EXACT
+World Soccer Winning Eleven 2014 - Aoki Samurai no Chousen (Japan)	World Soccer Winning Eleven 2014 - Aoki Samurai no Chousen	Released:	2014	SINGLE(400x240)	EXACT
+Wreck-It Ralph (Europe) (En,Fr,De,Es,It,Nl,Sv) (Rev 1)	Wreck-It Ralph	Released:	2012	SINGLE(400x241)	EXACT
+Wreck-It Ralph (Europe) (En,Fr,De,Es,It,Nl,Sv)	Wreck-It Ralph	Released:	2012	SINGLE(400x241)	EXACT
+Wreck-It Ralph (USA) (En,Fr)	Wreck-It Ralph	Released:	2012	SINGLE(400x241)	EXACT
+Xeodrifter (USA)	Xeodrifter	Released:	2014	SINGLE(500x300)	EXACT
+Yakari - The Mystery of Four Seasons (Europe) (En,Fr,De,Es,It)	Yakari - The Mystery of Four Seasons	Released:	2015	SINGLE(400x239)	EXACT
+Yeolhyeolgyeongpa Kunio-Kun Special (Korea)	Yeolhyeolgyeongpa Kunio-Kun Special	Released:	2012	SINGLE(399x237)	EXACT
+Yo-Kai Watch (Australia)	Yo-Kai Watch	Released:	2016	SINGLE(400x238)	EXACT
+Yo-Kai Watch (Europe) (En,Fr,De,Es,It)	Yo-Kai Watch	Released:	2016	SINGLE(400x238)	EXACT
+Yo-Kai Watch (Korea)	Yo-Kai Watch	Released:	2015	SINGLE(400x238)	EXACT
+Yo-Kai Watch (USA)	Yo-Kai Watch	Released:	2016	TOP_CROP(400x480->400x240)	EXACT
+Yo-Kai Watch 2 - Bony Spirits (Australia)	Yo-Kai Watch 2 - Bony Spirits	Released:	2017	SINGLE(400x240)	EXACT
+Yo-Kai Watch 2 - Bony Spirits (Europe) (En,Fr,De,Es,It,Nl)	Yo-Kai Watch 2 - Bony Spirits	Released:	2017	SINGLE(400x240)	EXACT
+Yo-Kai Watch 2 - Bony Spirits (USA)	Yo-Kai Watch 2 - Bony Spirits	Released:	2017	SINGLE(400x240)	EXACT
+Yo-Kai Watch 2 - Fleshy Souls (Australia)	Yo-Kai Watch 2 - Fleshy Souls	Released:	2017	SINGLE(400x240)	EXACT
+Yo-Kai Watch 2 - Fleshy Souls (Europe) (En,Fr,De,Es,It,Nl)	Yo-Kai Watch 2 - Fleshy Souls	Released:	2017	SINGLE(400x240)	EXACT
+Yo-Kai Watch 2 - Fleshy Souls (USA)	Yo-Kai Watch 2 - Fleshy Souls	Released:	2017	SINGLE(400x240)	EXACT
+Yo-Kai Watch 2 - Psychic Specters (Australia)	Yo-Kai Watch 2 - Psychic Specters	Released:	2017	SINGLE(400x220)	EXACT
+Yo-Kai Watch 2 - Psychic Specters (Europe) (En,Fr,De,Es,It,Nl,Ru)	Yo-Kai Watch 2 - Psychic Specters	Released:	2017	SINGLE(400x220)	EXACT
+Yo-Kai Watch 2 - Psychic Specters (USA) (En,Fr,Es)	Yo-Kai Watch 2 - Psychic Specters	Released:	2017	SINGLE(400x220)	EXACT
+Yo-Kai Watch 3 (Europe) (En,Fr,De,Es,It)	Yo-Kai Watch 3	Released:	2019	SINGLE(400x240)	EXACT
+Yo-Kai Watch 3 (France)	Yo-Kai Watch 3	Released:	2019	SINGLE(400x240)	EXACT
+Yo-Kai Watch 3 (Germany)	Yo-Kai Watch 3	Released:	2019	SINGLE(400x240)	EXACT
+Yo-Kai Watch 3 (Italy)	Yo-Kai Watch 3	Released:	2019	SINGLE(400x240)	EXACT
+Yo-Kai Watch 3 (Spain)	Yo-Kai Watch 3	Released:	2019	SINGLE(400x240)	EXACT
+Yo-Kai Watch 3 (USA)	Yo-Kai Watch 3	Released:	2019	SINGLE(400x240)	EXACT
+Yo-Kai Watch Blasters - Red Cat Corps (Europe) (En,Fr,De,Es,It)	Yo-Kai Watch Blasters - Red Cat Corps	Released:	2018	SINGLE(400x238)	EXACT
+Yo-Kai Watch Blasters - Red Cat Corps (USA)	Yo-Kai Watch Blasters - Red Cat Corps	Released:	2018	TOP_CROP(400x480->400x240)	EXACT
+Yo-Kai Watch Blasters - White Dog Squad (Europe) (En,Fr,De,Es,It)	Yo-Kai Watch Blasters - White Dog Squad	Released:	2018	SINGLE(354x236)	EXACT
+Yo-Kai Watch Blasters - White Dog Squad (USA)	Yo-Kai Watch Blasters - White Dog Squad	Released:	2018	TOP_CROP(400x480->400x240)	EXACT
+Yo-Kai Watch Wonjo (Korea)	Yo-Kai Watch Wonjo	Released:		SINGLE(400x240)	UNMATCHED
+Yogoe Watch 2 - Bonga (Korea)	Yogoe Watch 2 - Bonga	Released:	2017	SINGLE(400x240)	EXACT
+Yogoe Watch Busters - Jeogmyodan (Korea)	Yogoe Watch Busters - Jeogmyodan	Released:	2018	SINGLE(354x236)	FUZZY(yogoe watch busters jeongmyodan)
+Yoshi's New Island (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru)	Yoshi's New Island	Released:	2014	SINGLE(400x240)	EXACT
+Yoshi's New Island (Japan)	Yoshi's New Island	Released:	2014	SINGLE(400x240)	EXACT
+Yoshi's New Island (Taiwan) (Ja)	Yoshi's New Island	Released:	2014	SINGLE(400x240)	EXACT
+Yoshi's New Island (USA) (En,Fr,Es)	Yoshi's New Island	Released:	2014	TOP_CROP(512x614->512x307)	EXACT
+Youkai Sangokushi (Japan)	Youkai Sangokushi	Released:	2016	SINGLE(400x240)	EXACT
+Youkai Watch (Japan)	Youkai Watch	Released:	2014	SINGLE(400x238)	EXACT
+Youkai Watch 2 - Ganso (Japan) (Rev 1)	Youkai Watch 2 - Ganso	Released:	2014	SINGLE(400x240)	EXACT
+Youkai Watch 2 - Ganso (Japan) (Rev 2)	Youkai Watch 2 - Ganso	Released:	2014	SINGLE(400x240)	EXACT
+Youkai Watch 2 - Ganso (Japan) (Rev 3)	Youkai Watch 2 - Ganso	Released:	2014	SINGLE(400x240)	EXACT
+Youkai Watch 2 - Ganso (Japan)	Youkai Watch 2 - Ganso	Released:	2014	SINGLE(400x240)	EXACT
+Youkai Watch 2 - Honke (Japan) (Rev 1)	Youkai Watch 2 - Honke	Released:	2014	SINGLE(400x240)	EXACT
+Youkai Watch 2 - Honke (Japan) (Rev 2)	Youkai Watch 2 - Honke	Released:	2014	SINGLE(400x240)	EXACT
+Youkai Watch 2 - Honke (Japan) (Rev 3)	Youkai Watch 2 - Honke	Released:	2014	SINGLE(400x240)	EXACT
+Youkai Watch 2 - Honke (Japan)	Youkai Watch 2 - Honke	Released:	2014	SINGLE(400x240)	EXACT
+Youkai Watch 2 - Shinuchi (Japan) (Rev 1)	Youkai Watch 2 - Shinuchi	Released:	2014	SINGLE(400x220)	EXACT
+Youkai Watch 2 - Shinuchi (Japan) (Rev 2)	Youkai Watch 2 - Shinuchi	Released:	2014	SINGLE(400x220)	EXACT
+Youkai Watch 2 - Shinuchi (Japan)	Youkai Watch 2 - Shinuchi	Released:	2014	SINGLE(400x220)	EXACT
+Youkai Watch 2 - Shinuchi (Korea)	Youkai Watch 2 - Shinuchi	Released:	2014	SINGLE(400x220)	EXACT
+Youkai Watch 3 - Sukiyaki (Japan)	Youkai Watch 3 - Sukiyaki	Released:	2016	SINGLE(400x240)	EXACT
+Youkai Watch 3 - Sushi (Japan)	Youkai Watch 3 - Sushi	Released:	2016	SINGLE(400x240)	EXACT
+Youkai Watch 3 - Tempura (Japan)	Youkai Watch 3 - Tempura	Released:	2016	SINGLE(400x240)	EXACT
+Youkai Watch 3 Sushi (Japan)	Youkai Watch 3 Sushi	Released:	2016	TOP_CROP(400x480->400x240)	EXACT
+Youkai Watch Busters - Akanekodan (Japan) (Rev 1)	Youkai Watch Busters - Akanekodan	Released:	2015	SINGLE(400x238)	EXACT
+Youkai Watch Busters - Akanekodan (Japan)	Youkai Watch Busters - Akanekodan	Released:	2015	SINGLE(400x238)	EXACT
+Youkai Watch Busters - Shiroinutai (Japan) (Rev 1)	Youkai Watch Busters - Shiroinutai	Released:	2015	SINGLE(354x236)	EXACT
+Youkai Watch Busters - Shiroinutai (Japan)	Youkai Watch Busters - Shiroinutai	Released:	2015	SINGLE(354x236)	EXACT
+Youkai Watch Busters - Shiroinutai (Korea)	Youkai Watch Busters - Shiroinutai	Released:	2015	SINGLE(354x236)	EXACT
+Young Justice - Legacy (USA) (En,Fr,Es)	Young Justice - Legacy	Released:		SINGLE(400x240)	EXACT_NO_YEAR
+Yowamushi Pedal - Ashita e no High Cadence (Japan)	Yowamushi Pedal - Ashita e no High Cadence	Released:	2015	SINGLE(400x220)	EXACT
+Yu-Gi-Oh! Duel Monsters - Saikyo Card Battle (Japan)	Yu-Gi-Oh! Duel Monsters - Saikyo Card Battle	Released:		TOP_CROP(400x480->400x240)	UNMATCHED
+Yu-Gi-Oh! Zexal - Gekitotsu! Duel Carnival! (Japan)	Yu-Gi-Oh! Zexal - Gekitotsu! Duel Carnival!	Released:	2014	SINGLE(400x224)	EXACT
+Yu-Gi-Oh! Zexal - World Duel Carnival (Europe) (En,Fr,De,Es,It)	Yu-Gi-Oh! Zexal - World Duel Carnival	Released:	2014	SINGLE(400x224)	EXACT
+Yuugen Gaisha Brave Company (Japan)	Yuugen Gaisha Brave Company	Released:	2011	SINGLE(400x218)	EXACT
+Zelda Jeonseol Majora Gamyeon 3D (Korea)	Zelda Jeonseol Majora Gamyeon 3D	Released:	2016	SINGLE(400x240)	EXACT
+Zelda Jeonseol Sindeul-ui Triforce 2 (Korea)	Zelda Jeonseol Sindeul-ui Triforce 2	Released:	2014	SINGLE(400x242)	EXACT
+Zelda no Densetsu - Kamigami no Triforce 2 (Japan)	Zelda no Densetsu - Kamigami no Triforce 2	Released:	2013	SINGLE(400x242)	EXACT
+Zelda no Densetsu - Mujura no Kamen 3D (Japan) (Rev 1)	Zelda no Densetsu - Mujura no Kamen 3D	Released:	2015	SINGLE(400x240)	EXACT
+Zelda no Densetsu - Toki no Ocarina 3D (Japan) (Rev 1)	Zelda no Densetsu - Toki no Ocarina 3D	Released:	2012	SINGLE(317x237)	EXACT
+Zelda no Densetsu - Toki no Ocarina 3D (Japan)	Zelda no Densetsu - Toki no Ocarina 3D	Released:	2012	SINGLE(317x237)	EXACT
+Zelda no Densetsu - Tri Force 3-Juushi (Taiwan) (Ja)	Zelda no Densetsu - Tri Force 3-Juushi	Released:	2015	SINGLE(400x238)	EXACT
+Zelda no Densetsu - Triforce 3-Juushi (Japan) (Rev 1)	Zelda no Densetsu - Triforce 3-Juushi	Released:	2015	SINGLE(400x238)	EXACT
+Zelda no Densetsu - Triforce 3-Juushi (Japan)	Zelda no Densetsu - Triforce 3-Juushi	Released:	2015	SINGLE(400x238)	EXACT
+Zero Escape - Toki no Dilemma (Japan)	Zero Escape - Toki no Dilemma	Released:	2016	SINGLE(400x240)	EXACT
+Zero Escape - Virtue's Last Reward (Europe) (Rev 2)	Zero Escape - Virtue's Last Reward	Released:	2012	SINGLE(400x239)	EXACT
+Zero Escape - Virtue's Last Reward (Europe)	Zero Escape - Virtue's Last Reward	Released:	2012	SINGLE(400x239)	EXACT
+Zero Escape - Virtue's Last Reward (USA) (Rev 2)	Zero Escape - Virtue's Last Reward	Released:	2013	SINGLE(400x239)	EXACT
+Zero Escape - Virtue's Last Reward (USA)	Zero Escape - Virtue's Last Reward	Released:	2013	TOP_CROP(400x480->400x240)	EXACT
+Zero Escape - Zero Time Dilemma (USA)	Zero Escape - Zero Time Dilemma	Released:	2016	TOP_CROP(400x480->400x240)	EXACT
+Zoo Keeper 3D (Japan)	Zoo Keeper 3D	Released:	2012	SINGLE(382x228)	EXACT
+Zoo Resort 3D (Europe) (En,Fr,De,Es,It,Nl)	Zoo Resort 3D	Released:	2011	SINGLE(400x239)	EXACT
+Zoo Resort 3D (USA) (En,Fr,Es)	Zoo Resort 3D	Released:	2011	SINGLE(400x239)	EXACT
+Zyuden Sentai Kyouryuger - Game de Gaburincho!! (Japan)	Zyuden Sentai Kyouryuger - Game de Gaburincho!!	Released:	2013	SINGLE(400x220)	EXACT
