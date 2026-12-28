@@ -1,30 +1,23 @@
 <b>Description:</b>
 
 <p>
-VCiicon will be a way to generate a Virtual Console Icon (along with an XML and banner) for an injected game.
+VCiicon-3ds is a way to make Wii U Virtual Console-style 3DS banners (bootTvTex, and bootDrcTex if you want it) for title screen PNGs stored/placed in the ./screenshots folder.
 
-This makes them look as good as Nintendo does them, and even uses the same backgrounds and such.
+Tried to make the 3DS equivalent of what a Wii U virtual console banner would look like. It auto-crops dual-screen screenshots, adds the game title with soft beveled depth around the text, and pulls the release year from 3dstdb.xml.
 
-For now you need to install ImageMagick in order to use this. Also, please note that this is a work in progress so not everything's done yet.
+It spits out PNGs by default so they're way smaller for repos, or you can output Wii U-ready 24-bit TGAs instead. ImageMagick and Python 3 are the only dependencies other than Linux default dependencies. If the formatting sucks let me know as I am an idiot
 </p>
 
 <b>Instructions:</b>
 
 <ol>
- <li>Find a good title screen image of your game. Please make sure it's at least 400x300 (or 400x366 for GBA) for it to look good on the banner.</li>
- <li>Name it as screenshot.png (or other picture extension).</li>
- <li>Run the script (sh vciicon.sh <name of platform>) and it will do the rest. It will save it in the Meta Folder. Please remember if you're making another icon to move the folder after it's done before making another one or else it will be deleted.</li>
+ <li>Find a good title screen PNG of your game (500x300 title screen or screenshot of entire 3ds viewport with title screen on the top, either works).</li>
+ <li>Name it as "{TITLE} ({REGION}).png" (for example: Mario Kart 7 (USA).png) and put it in <code>./screenshots</code>.</li>
+ <li>In the main folder directory, run <code>./vciicon-3ds.sh ./screenshots</code> (finished titles end up in <code>./output</code>).</li>
+ <li>Optional flags to put before the command: <code>OUT_FORMAT=tga</code> (or <code>both</code>) for Wii U TGAs, <code>MAKE_DRC=1</code> to also make <code>bootDrcTex</code>, and <code>REGION_MODE=imports</code> or <code>all</code> if you want "Released in ..." text.</li>
 </ol>
-
-<b>To-Do:</b>
-
-<ul>
- <li>Add options to use OriginalHamster's templates.</li>
- <li>Make a banner with this.</li>
- <li>Make an XML with this.</li>
- <li>Make this work with Windows.</li>
-</ul>
 
 <b>Download Here:</b>
 
-<b><a href="http://www.imagemagick.org/script/binary-releases.php">ImageMagick</a></b>
+<b><a href="https://imagemagick.org/download/">ImageMagick</a></b><br>
+<b><a href="https://www.gametdb.com/3DS/downloads">GameTDB 3DS Database (3dstdb.xml)</a></b>
